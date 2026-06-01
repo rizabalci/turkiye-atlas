@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Türkiye: Best Places to Visit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F4EBDA;
+    --bg-2:#EFE3CC;
+    --ink:#2A2017;
+    --ink-soft:#5C4F40;
+    --ink-faint:#8A7A66;
+    --surface:#FFFBF2;
+    --line:#E2D3B6;
+    --teal:#136F75;
+    --teal-deep:#0C4F54;
+    --terra:#C2552A;
+    --saffron:#D89A22;
+    --gold:#B98A1E;
+    --shadow:0 1px 2px rgba(42,32,23,.06), 0 10px 30px -12px rgba(42,32,23,.22);
+    --shadow-lg:0 30px 60px -20px rgba(42,32,23,.35);
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Hanken Grotesk',sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* Iznik tile motif backdrop */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:
+      radial-gradient(circle at 50% 50%, transparent 0 13px, var(--bg-2) 13px 14px, transparent 14px),
+      radial-gradient(circle at 0 0, transparent 0 13px, var(--bg-2) 13px 14px, transparent 14px),
+      radial-gradient(circle at 100% 100%, transparent 0 13px, var(--bg-2) 13px 14px, transparent 14px);
+    background-size:48px 48px;
+  }
+  .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 22px 90px}
+
+  /* Top bar */
+  .topbar{
+    position:sticky;top:0;z-index:40;
+    background:rgba(244,235,218,.82);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+    margin:0 -22px;padding:14px 22px;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+  }
+  .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces';font-weight:800;font-size:19px;letter-spacing:.2px}
+  .brand .crescent{
+    width:30px;height:30px;border-radius:50%;flex:none;position:relative;
+    background:radial-gradient(circle at 32% 38%, var(--terra), #9c3f1d);
+    box-shadow:inset -3px -3px 6px rgba(0,0,0,.25);
+  }
+  .brand .crescent::after{content:"";position:absolute;inset:0;border-radius:50%;
+    background:var(--bg);transform:translate(7px,-3px) scale(.82)}
+  .shortlist-btn{
+    font-family:'Hanken Grotesk';font-weight:600;font-size:14px;cursor:pointer;
+    border:1px solid var(--teal);color:var(--teal-deep);background:transparent;
+    padding:9px 15px;border-radius:999px;display:flex;align-items:center;gap:8px;transition:.18s;
+  }
+  .shortlist-btn:hover{background:var(--teal);color:#fff}
+  .shortlist-btn .count{
+    background:var(--terra);color:#fff;border-radius:999px;min-width:20px;height:20px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;padding:0 5px}
+
+  /* Hero */
+  .hero{padding:54px 0 30px;text-align:center;position:relative}
+  .kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--terra);font-weight:700;margin-bottom:14px}
+  .hero h1{
+    font-family:'Fraunces';font-weight:800;font-size:clamp(54px,11vw,124px);line-height:.9;
+    letter-spacing:-1.5px;color:var(--ink);position:relative;display:inline-block}
+  .hero h1 .dot{color:var(--teal)}
+  .hero p{max-width:560px;margin:20px auto 0;color:var(--ink-soft);font-size:17px}
+  .stats{display:flex;justify-content:center;gap:34px;margin-top:30px;flex-wrap:wrap}
+  .stat{text-align:center}
+  .stat b{display:block;font-family:'Fraunces';font-weight:600;font-size:32px;color:var(--teal-deep);line-height:1}
+  .stat span{font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-faint);font-weight:600}
+
+  /* Controls */
+  .controls{margin-top:18px}
+  .searchrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .search{
+    flex:1;min-width:230px;display:flex;align-items:center;gap:10px;
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:12px 18px;box-shadow:var(--shadow)}
+  .search svg{flex:none;opacity:.5}
+  .search input{border:none;outline:none;background:transparent;font-family:inherit;font-size:15px;width:100%;color:var(--ink)}
+  .toggle{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:var(--shadow)}
+  .toggle button{
+    border:none;background:transparent;font-family:inherit;font-weight:600;font-size:14px;color:var(--ink-soft);
+    padding:8px 16px;border-radius:999px;cursor:pointer;transition:.16s}
+  .toggle button.on{background:var(--teal);color:#fff}
+
+  .filtergroup{margin-bottom:13px}
+  .filtergroup .lbl{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;
+    border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+    padding:7px 14px;border-radius:999px;transition:.15s;display:inline-flex;align-items:center;gap:7px}
+  .chip:hover{border-color:var(--teal)}
+  .chip .swatch{width:9px;height:9px;border-radius:50%;flex:none}
+  .chip.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+  .chip.on.region{background:var(--region-c,var(--ink));border-color:var(--region-c,var(--ink))}
+
+  .meta{display:flex;justify-content:space-between;align-items:center;margin:24px 0 16px;flex-wrap:wrap;gap:10px}
+  .meta .rescount{font-size:14px;color:var(--ink-faint);font-weight:600}
+  .meta .rescount b{color:var(--ink);font-weight:700}
+  .clear{font-family:inherit;font-size:13px;font-weight:600;color:var(--terra);background:none;border:none;cursor:pointer;text-decoration:underline}
+
+  /* Grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+    cursor:pointer;transition:transform .2s cubic-bezier(.2,.7,.3,1),box-shadow .2s;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;position:relative}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+  .card .top{height:120px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:14px}
+  .card .top .pat{position:absolute;inset:0;opacity:.9}
+  .card .top .num{position:absolute;top:10px;right:14px;font-family:'Fraunces';font-weight:600;font-size:15px;color:rgba(255,255,255,.85)}
+  .card .top .reg{position:relative;z-index:2;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.3)}
+  .card .body{padding:15px 16px 17px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-family:'Fraunces';font-weight:600;font-size:22px;line-height:1.1;letter-spacing:-.3px;margin-bottom:7px}
+  .card .blurb{font-size:14px;color:var(--ink-soft);flex:1}
+  .card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+  .tag{font-size:11px;font-weight:600;color:var(--teal-deep);background:rgba(19,111,117,.1);padding:3px 9px;border-radius:999px}
+  .tag.season{color:var(--terra);background:rgba(194,85,42,.1)}
+  .tag.cost{color:var(--gold);background:rgba(185,138,30,.13)}
+  .foodhint{margin-top:9px;font-size:12.5px;color:var(--ink-faint);line-height:1.4}
+  .foodhint b{color:var(--ink-soft);font-weight:700}
+  .cardfact{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink-faint);line-height:1.5;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .cardfact b{color:var(--gold);font-weight:700}
+  .surprise{font-family:'Hanken Grotesk';font-weight:600;font-size:14px;cursor:pointer;border:1px solid var(--gold);
+    color:var(--gold);background:transparent;padding:11px 17px;border-radius:999px;transition:.18s;white-space:nowrap}
+  .surprise:hover{background:var(--gold);color:#fff}
+  .hl.food li::before{background:var(--terra)}
+  .costnote{font-size:13px;color:var(--ink-soft);margin-top:12px;line-height:1.55}
+  .costnote.dim{color:var(--ink-faint);font-size:12px;border-top:1px solid var(--line);padding-top:11px;margin-top:14px}
+  .fact{margin:2px 0 20px;background:rgba(216,154,34,.1);border-left:3px solid var(--gold);padding:13px 16px;border-radius:0 12px 12px 0;font-size:14.5px;color:var(--ink-soft);line-height:1.58}
+  .fact .fl{display:block;font-family:'Fraunces';font-weight:600;font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+  .card .fav{
+    position:absolute;top:10px;left:12px;z-index:3;width:32px;height:32px;border-radius:50%;
+    background:rgba(255,251,242,.85);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;
+    backdrop-filter:blur(4px);transition:.15s;font-size:15px}
+  .card .fav:hover{transform:scale(1.12)}
+  .card .fav.on{background:var(--terra)}
+
+  .empty{text-align:center;padding:70px 20px;color:var(--ink-faint)}
+  .empty h3{font-family:'Fraunces';font-size:26px;color:var(--ink-soft);margin-bottom:8px}
+
+  /* Map */
+  .mapwrap{display:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:8px;box-shadow:var(--shadow);position:relative}
+  .mapwrap.show{display:block}
+  .grid.hide{display:none}
+  #map{width:100%;height:auto;display:block;border-radius:12px}
+  .map-tip{
+    position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:12.5px;font-weight:600;
+    padding:5px 10px;border-radius:7px;transform:translate(-50%,-130%);white-space:nowrap;opacity:0;transition:opacity .12s;z-index:5}
+  .map-tip::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--ink)}
+
+  /* Modal */
+  .overlay{position:fixed;inset:0;z-index:60;background:rgba(42,32,23,.55);backdrop-filter:blur(4px);
+    display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .2s}
+  .overlay.show{display:flex;opacity:1}
+  .modal{
+    background:var(--surface);border-radius:24px;max-width:640px;width:100%;max-height:90vh;overflow:auto;
+    box-shadow:var(--shadow-lg);transform:translateY(14px) scale(.99);transition:transform .25s cubic-bezier(.2,.7,.3,1);position:relative}
+  .overlay.show .modal{transform:none}
+  .modal .hd{height:160px;position:relative;display:flex;align-items:flex-end;padding:20px 26px}
+  .modal .hd .pat{position:absolute;inset:0}
+  .modal .hd .reg{position:relative;z-index:2;color:#fff;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+  .modal .x{position:absolute;top:16px;right:16px;z-index:5;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:rgba(255,251,242,.9);font-size:20px;color:var(--ink);display:flex;align-items:center;justify-content:center;transition:.15s}
+  .modal .x:hover{transform:rotate(90deg)}
+  .modal .ct{padding:24px 26px 28px}
+  .modal h2{font-family:'Fraunces';font-weight:800;font-size:36px;letter-spacing:-.6px;line-height:1;margin-bottom:6px}
+  .modal .sub{color:var(--ink-soft);font-size:16px;margin-bottom:18px}
+  .modal .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+  .pill{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);display:inline-flex;gap:6px;align-items:center}
+  .pill b{color:var(--ink)}
+  .modal h4{font-family:'Fraunces';font-weight:600;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terra);margin:20px 0 10px}
+  .modal p.why{font-size:15.5px;color:var(--ink-soft);line-height:1.65}
+  .hl{list-style:none;display:grid;gap:9px}
+  .hl li{display:flex;gap:11px;font-size:15px;color:var(--ink-soft);align-items:flex-start}
+  .hl li::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--teal);margin-top:8px;flex:none;transform:rotate(45deg)}
+  .modal .addbtn{
+    margin-top:24px;width:100%;border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;
+    padding:15px;border-radius:14px;background:var(--teal);color:#fff;transition:.16s}
+  .modal .addbtn:hover{background:var(--teal-deep)}
+  .modal .addbtn.on{background:var(--terra)}
+
+  /* Shortlist drawer */
+  .drawer{position:fixed;top:0;right:0;height:100%;width:380px;max-width:90vw;z-index:70;background:var(--surface);
+    box-shadow:-30px 0 60px -20px rgba(42,32,23,.4);transform:translateX(105%);transition:transform .3s cubic-bezier(.2,.7,.3,1);
+    display:flex;flex-direction:column}
+  .drawer.show{transform:none}
+  .drawer .dh{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .drawer .dh h3{font-family:'Fraunces';font-weight:800;font-size:24px}
+  .drawer .dh button{background:none;border:none;font-size:24px;cursor:pointer;color:var(--ink-soft)}
+  .drawer .dbody{flex:1;overflow:auto;padding:14px 18px}
+  .drawer .di{display:flex;gap:12px;align-items:center;padding:11px;border:1px solid var(--line);border-radius:13px;margin-bottom:10px;background:var(--bg)}
+  .drawer .di .sw{width:34px;height:34px;border-radius:9px;flex:none}
+  .drawer .di .info{flex:1;min-width:0}
+  .drawer .di .info b{font-family:'Fraunces';font-weight:600;font-size:16px;display:block;line-height:1.1}
+  .drawer .di .info span{font-size:12px;color:var(--ink-faint)}
+  .drawer .di .rm{background:none;border:none;cursor:pointer;color:var(--terra);font-size:18px;flex:none}
+  .drawer .dsum{padding:9px 18px;background:var(--bg-2);font-size:13.5px;font-weight:600;color:var(--ink-soft);text-align:center}
+  .drawer .df{padding:16px 18px;border-top:1px solid var(--line)}
+  .drawer .df textarea{width:100%;height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;font-family:inherit;font-size:12.5px;color:var(--ink-soft);resize:none;margin-bottom:10px;background:var(--bg)}
+  .drawer .df button{width:100%;border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:14px;padding:13px;border-radius:12px;background:var(--ink);color:var(--surface);transition:.16s}
+  .drawer .df button:hover{background:var(--teal-deep)}
+  .drawer .dempty{text-align:center;color:var(--ink-faint);padding:50px 20px;font-size:14px}
+  .scrim{position:fixed;inset:0;z-index:65;background:rgba(42,32,23,.4);display:none}
+  .scrim.show{display:block}
+
+  footer{text-align:center;margin-top:60px;color:var(--ink-faint);font-size:13px}
+
+  @media(max-width:560px){
+    .hero{padding:36px 0 20px}
+    .stats{gap:22px}
+    .modal h2{font-size:30px}
+    .topbar .brand span{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand"><span class="crescent"></span><span>Türkiye Atlas</span></div>
+  <button class="shortlist-btn" id="openDrawer">My Trip <span class="count" id="slCount">0</span></button>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker">Best Places to Visit</div>
+    <h1>Türkiye<span class="dot">.</span></h1>
+    <p>From the balloons over Cappadocia to the sunken cities of the Turquoise Coast. Filter by region, interest and season, then build a shortlist for your next trip.</p>
+    <div class="stats">
+      <div class="stat"><b id="stPlaces">0</b><span>Places</span></div>
+      <div class="stat"><b>6</b><span>Regions</span></div>
+      <div class="stat"><b id="stCoast">0</b><span>Coastal spots</span></div>
+    </div>
+  </header>
+
+  <section class="controls">
+    <div class="searchrow">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4-4"/></svg>
+        <input id="q" type="text" placeholder="Search a place, region or vibe...">
+      </label>
+      <div class="toggle">
+        <button id="vGrid" class="on">Grid</button>
+        <button id="vMap">Map</button>
+      </div>
+      <button id="surprise" class="surprise">Surprise me</button>
+    </div>
+
+    <div class="filtergroup">
+      <div class="lbl">Region</div>
+      <div class="chips" id="regionChips"></div>
+    </div>
+    <div class="filtergroup">
+      <div class="lbl">Interest</div>
+      <div class="chips" id="typeChips"></div>
+    </div>
+    <div class="filtergroup">
+      <div class="lbl">Best season</div>
+      <div class="chips" id="seasonChips"></div>
+    </div>
+    <div class="filtergroup">
+      <div class="lbl">Price level</div>
+      <div class="chips" id="costChips"></div>
+    </div>
+
+    <div class="meta">
+      <div class="rescount"><b id="resN">0</b> places shown</div>
+      <button class="clear" id="clearBtn">Reset filters</button>
+    </div>
+  </section>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="mapwrap" id="mapwrap">
+    <svg id="map" viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="map-tip" id="mapTip"></div>
+  </div>
+
+  <footer>Built client-side for Riza. No tracking, no servers, no API. Pick a place and start planning.</footer>
+</div>
+
+<!-- Modal -->
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal"></div>
+</div>
+
+<!-- Drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer">
+  <div class="dh"><h3>My Trip</h3><button id="closeDrawer">&times;</button></div>
+  <div class="dsum" id="dsum"></div>
+  <div class="dbody" id="dbody"></div>
+  <div class="df" id="df" style="display:none">
+    <textarea id="slText" readonly></textarea>
+    <button id="copyBtn">Copy itinerary list</button>
+  </div>
+</aside>
+
+<script>
+const REGIONS = {
+  "Istanbul & Marmara": "#136F75",
+  "Aegean": "#2E8B8B",
+  "Mediterranean": "#C2552A",
+  "Cappadocia & Central Anatolia": "#B98A1E",
+  "Black Sea": "#3E7A4E",
+  "Eastern & Southeastern Anatolia": "#8A4C8C"
+};
+
+const DATA = [
+  {n:"Istanbul",r:"Istanbul & Marmara",t:["City","History","Food","Spiritual"],s:["Spring","Autumn"],d:4,lat:41.0082,lng:28.9784,
+   b:"Two continents, one impossible skyline.",
+   w:"Byzantium, Constantinople and Istanbul, all stacked on the same hills. You can stand inside Hagia Sophia in the morning, cross to Asia by ferry for lunch in Kadıköy, and watch the Bosphorus turn gold from a rooftop at night.",
+   h:["Hagia Sophia and the Blue Mosque facing each other across Sultanahmet","Topkapı Palace and the Basilica Cistern","Getting lost in the Grand Bazaar and Spice Bazaar","A Bosphorus ferry between Europe and Asia","Eating your way through Kadıköy and Karaköy"]},
+  {n:"Cappadocia (Göreme)",r:"Cappadocia & Central Anatolia",t:["Nature","History","Adventure"],s:["Spring","Autumn"],d:3,lat:38.6431,lng:34.8307,
+   b:"Hot-air balloons drifting over a moonscape of fairy chimneys.",
+   w:"A volcanic landscape carved into cones, valleys and entire cities dug underground. Sleep in a cave hotel, watch hundreds of balloons rise at dawn, and walk through rock churches painted a thousand years ago.",
+   h:["A sunrise hot-air balloon flight","Göreme Open-Air Museum frescoes","Derinkuyu and Kaymaklı underground cities","Hiking the Rose and Red Valleys","Staying in a carved cave hotel"]},
+  {n:"Pamukkale & Hierapolis",r:"Aegean",t:["Nature","History"],s:["Spring","Autumn"],d:1,lat:37.9203,lng:29.1206,
+   b:"White travertine terraces above a Roman spa city.",
+   w:"Calcium-rich springs have built blinding white pools down the hillside over millennia. Above them sit the ruins of Hierapolis, where you can swim among toppled marble columns.",
+   h:["Walking the travertine terraces barefoot","Swimming in Cleopatra's antique pool over sunken columns","The Hierapolis theatre and necropolis"]},
+  {n:"Ephesus (Efes)",r:"Aegean",t:["History"],s:["Spring","Autumn"],d:1,lat:37.9398,lng:27.3417,
+   b:"The best-preserved classical city in the Mediterranean.",
+   w:"Marble streets, a library facade still standing two storeys high, and a theatre that held 25,000 people. One of the great Roman sites anywhere, and an easy day from İzmir or Kuşadası.",
+   h:["The Library of Celsus","The Great Theatre","The Terrace Houses with their mosaics","The site of the Temple of Artemis nearby"]},
+  {n:"Bodrum",r:"Aegean",t:["Beaches","City","Sailing"],s:["Summer"],d:3,lat:37.0344,lng:27.4305,
+   b:"Whitewashed nightlife capital and gület sailing hub.",
+   w:"Bougainvillea, a Crusader castle on the harbour and a marina full of wooden gulets ready to sail. Party in town or escape to quieter coves around the peninsula.",
+   h:["Castle of St Peter and its underwater archaeology museum","A blue cruise on a traditional gület","Sunset and seafood in Gümüşlük","Beach days around Bitez and Türkbükü"]},
+  {n:"Fethiye",r:"Mediterranean",t:["Beaches","Nature","Adventure","Sailing"],s:["Summer","Spring","Autumn"],d:4,lat:36.6213,lng:29.1164,
+   b:"Gateway to the Turquoise Coast and the Lycian Way.",
+   w:"A working harbour town surrounded by the best of the south coast: lagoons, gorges, a ghost village and the start of Turkey's great long-distance trail.",
+   h:["The Ölüdeniz Blue Lagoon","Paragliding off Babadağ mountain","The 12 Islands boat trip","Kayaköy abandoned stone village","Saklıkent Gorge"]},
+  {n:"Ölüdeniz",r:"Mediterranean",t:["Beaches","Adventure"],s:["Summer"],d:2,lat:36.5486,lng:29.1156,
+   b:"The postcard lagoon you have seen a thousand times.",
+   w:"A sheltered turquoise lagoon ringed by pine and mountain, and one of the world's top spots to paraglide straight down to the beach.",
+   h:["The Blue Lagoon nature park","Tandem paragliding from 1,900m","A boat trip to Butterfly Valley"]},
+  {n:"Kaş",r:"Mediterranean",t:["Beaches","Diving","Nature"],s:["Summer","Spring","Autumn"],d:3,lat:36.2017,lng:29.6386,
+   b:"Laid-back diving town with the clearest water on the coast.",
+   w:"Lycian rock tombs sit right in the streets, the diving is the best in the country, and life moves at a slow, friendly pace. A favourite base on the south coast.",
+   h:["Scuba diving over reefs and wrecks","Sea kayaking above the sunken city of Kekova","Kaputaş Beach in its dramatic ravine","Sunset drinks below the Lycian tombs"]},
+  {n:"Kalkan",r:"Mediterranean",t:["Beaches","Food"],s:["Summer"],d:2,lat:36.2645,lng:29.4137,
+   b:"Cliffside village of rooftop restaurants and hidden coves.",
+   w:"Steep whitewashed lanes tumble down to a small harbour, and the rooftop terraces are some of the best places to eat on the whole coast.",
+   h:["Dinner on a rooftop over the bay","Beach clubs cut into the cliffs","Day trips to Patara and Kaputaş"]},
+  {n:"Antalya",r:"Mediterranean",t:["City","Beaches","History"],s:["Spring","Summer","Autumn"],d:3,lat:36.8969,lng:30.7133,
+   b:"Old-town charm wrapped in a modern resort coast.",
+   w:"The Kaleiçi old quarter hides Roman gates and Ottoman houses behind the marina, while waterfalls drop into the sea and one of Turkey's best museums sits nearby.",
+   h:["Kaleiçi old town and Hadrian's Gate","The Antalya Archaeological Museum","Düden Waterfalls plunging into the sea","Konyaaltı and Lara beaches"]},
+  {n:"Olympos & Çıralı",r:"Mediterranean",t:["Nature","Beaches","History"],s:["Spring","Summer","Autumn"],d:2,lat:36.40,lng:30.47,
+   b:"Ancient ruins in the trees and eternal flames on the mountain.",
+   w:"A bohemian valley where Lycian ruins are swallowed by forest, treehouse camps line the river, and natural gas flames burn on the hillside after dark.",
+   h:["The Chimaera flames at Yanartaş after sunset","Olympos ruins among the pines","The long quiet turtle-nesting beach at Çıralı","Treehouse and bungalow stays"]},
+  {n:"Side",r:"Mediterranean",t:["History","Beaches"],s:["Summer"],d:2,lat:36.7673,lng:31.3893,
+   b:"Roman temples standing right on the sand.",
+   w:"A resort town built into and around a Greco-Roman city, with the Temple of Apollo glowing at sunset on the tip of the peninsula.",
+   h:["Temple of Apollo at golden hour","The ancient theatre and agora","Manavgat Waterfall nearby"]},
+  {n:"Kekova",r:"Mediterranean",t:["History","Nature","Adventure"],s:["Summer"],d:1,lat:36.18,lng:29.86,
+   b:"Kayak over a city that slid into the sea.",
+   w:"An earthquake dropped part of a Lycian settlement underwater, and you can paddle a clear-bottom kayak over staircases and walls just beneath the surface.",
+   h:["Sea kayaking over the sunken ruins","The castle and rock tombs at Simena","Boat trips from Üçağız"]},
+  {n:"Çeşme & Alaçatı",r:"Aegean",t:["Beaches","Adventure","Food"],s:["Summer"],d:3,lat:38.3225,lng:26.3067,
+   b:"Windsurf by day, stone streets and Aegean food by night.",
+   w:"Alaçatı's restored stone houses, bougainvillea and boutique hotels pair with reliable wind that makes Çeşme one of Europe's top windsurfing bases.",
+   h:["Windsurfing and kitesurfing at Alaçatı bay","The cobbled streets and cafes of Alaçatı","Ilıca's shallow warm beach","Thermal and coves around Ayayorgi"]},
+  {n:"İzmir",r:"Aegean",t:["City","Food"],s:["Spring","Autumn"],d:2,lat:38.4237,lng:27.1428,
+   b:"Easygoing Aegean metropolis with a great waterfront.",
+   w:"Turkey's most relaxed big city: a long seaside promenade, a sprawling old bazaar and a perfect launchpad for Ephesus, Şirince and the coast.",
+   h:["Sunset along the Kordon promenade","Kemeraltı bazaar and Kızlarağası Han","The historic Asansör elevator","Day trips to Ephesus and Şirince"]},
+  {n:"Şirince",r:"Aegean",t:["Food","Culture","Nature"],s:["Spring","Autumn"],d:1,lat:37.9469,lng:27.4486,
+   b:"Hillside Greek village famous for fruit wine.",
+   w:"A former Greek settlement of stone houses on a vineyard slope, now a slow afternoon of tastings, olive oil and views over the hills.",
+   h:["Tasting the local fruit wines","Browsing village handicrafts","Lunch with a valley view"]},
+  {n:"Ayvalık & Cunda",r:"Aegean",t:["Beaches","Food","Culture"],s:["Summer"],d:2,lat:39.3192,lng:26.6964,
+   b:"Olive-oil country and old Greek stone houses by the sea.",
+   w:"Faded mansions, fish restaurants and an island of windmills and churches just across a causeway. Quietly one of the loveliest stretches of the north Aegean.",
+   h:["Wandering Cunda Island's old streets","Seafood on the Cunda waterfront","Şeytan Sofrası viewpoint at sunset","Olive groves and oil tastings"]},
+  {n:"Bozcaada",r:"Aegean",t:["Beaches","Food","Culture"],s:["Summer"],d:2,lat:39.83,lng:26.05,
+   b:"Wine island with quiet beaches and a Venetian castle.",
+   w:"A small, breezy island of vineyards and pastel houses, far enough offshore to feel like a proper escape.",
+   h:["Wine tasting at island vineyards","Ayazma and Sulubahçe beaches","The Venetian-Genoese castle"]},
+  {n:"Assos (Behramkale)",r:"Aegean",t:["History","Beaches"],s:["Spring","Summer","Autumn"],d:1,lat:39.49,lng:26.34,
+   b:"A temple to Athena over the sea, where Aristotle once taught.",
+   w:"A hilltop village crowned by an ancient temple, with a tiny stone harbour below and the Greek island of Lesbos on the horizon.",
+   h:["The Temple of Athena at sunset","The old harbour and its fish tavernas","The cobbled climb through Behramkale"]},
+  {n:"Datça",r:"Aegean",t:["Nature","Beaches","Sailing"],s:["Summer"],d:2,lat:36.7256,lng:27.6856,
+   b:"A slow peninsula of almond groves and hidden coves.",
+   w:"Long, narrow and gloriously undeveloped, the Datça peninsula is where Turks go to slow down, ending at the ancient ruins of Knidos where two seas meet.",
+   h:["The ruins of Knidos at the tip","Quiet coves and clear swimming","Almond and honey from local farms","Boat trips along the peninsula"]},
+  {n:"Kuşadası",r:"Aegean",t:["Beaches","City"],s:["Summer"],d:2,lat:37.8579,lng:27.2610,
+   b:"Lively cruise port and base for Ephesus.",
+   w:"A busy resort with a marina and long beaches, best used as a comfortable base for Ephesus, the Dilek Peninsula national park and Şirince.",
+   h:["Dilek Peninsula national park beaches","Pigeon Island fortress","Easy access to Ephesus"]},
+  {n:"Priene, Miletus & Didyma",r:"Aegean",t:["History"],s:["Spring","Autumn"],d:1,lat:37.66,lng:27.28,
+   b:"Three Ionian ancient cities in one classic day.",
+   w:"A trio of Greek sites south of Kuşadası: a hillside grid city, a vast theatre, and one of the largest temples of the ancient world.",
+   h:["Priene's temple of Athena terrace","Miletus' huge theatre","The colossal Temple of Apollo at Didyma"]},
+  {n:"Trabzon (Sumela)",r:"Black Sea",t:["Nature","History","Spiritual"],s:["Summer"],d:3,lat:41.0027,lng:39.7168,
+   b:"Misty green mountains and a monastery glued to a cliff.",
+   w:"The Black Sea coast turns lush and steep here. The headline is Sumela, a Byzantine monastery clinging to a sheer rock face high in a forested valley.",
+   h:["Sumela Monastery on its cliff","The highland lake at Uzungöl","Hagia Sophia of Trabzon","Highland yayla villages and local food"]},
+  {n:"Ayder Plateau (Rize)",r:"Black Sea",t:["Nature","Adventure"],s:["Summer"],d:2,lat:40.95,lng:41.10,
+   b:"Tea-covered slopes, hot springs and Kaçkar trekking.",
+   w:"Cloud-wrapped pastures and wooden chalets at the foot of the Kaçkar mountains, with thermal springs to soak in after a day on the trails.",
+   h:["Soaking in the Ayder hot springs","Trekking in the Kaçkar Mountains","Highland breakfast with mountain honey"]},
+  {n:"Uzungöl",r:"Black Sea",t:["Nature"],s:["Summer","Autumn"],d:1,lat:40.62,lng:40.29,
+   b:"A mountain lake wrapped in fog and forest.",
+   w:"A still alpine lake below steep green peaks, often half-hidden in mist. Quietly one of the most photographed spots on the Black Sea.",
+   h:["Walking the lakeshore path","The mosque mirrored in the water","Mountain viewpoints above the valley"]},
+  {n:"Safranbolu",r:"Black Sea",t:["History","Culture"],s:["Spring","Autumn"],d:2,lat:41.2508,lng:32.6939,
+   b:"A UNESCO Ottoman town of timber mansions and saffron.",
+   w:"One of the best-preserved old towns in Turkey, a maze of red-roofed wooden konak houses, an old bazaar and the spice that gave the town its name.",
+   h:["Staying in a restored Ottoman mansion","The old bazaar and coppersmiths","Buying real saffron","Hıdırlık hill viewpoint over the roofs"]},
+  {n:"Amasra",r:"Black Sea",t:["Beaches","Food","History"],s:["Summer"],d:1,lat:41.7497,lng:32.3847,
+   b:"A two-bay fishing town under a Genoese castle.",
+   w:"A pretty little peninsula town wedged between two harbours, famous for grilled fish and a relaxed Black Sea holiday feel.",
+   h:["The Genoese castle walls","Fresh fish by the harbour","Wooden souvenir workshops"]},
+  {n:"Amasya",r:"Black Sea",t:["History","Culture"],s:["Spring","Autumn"],d:1,lat:40.6499,lng:35.8353,
+   b:"Ottoman houses on a river beneath rock-cut royal tombs.",
+   w:"A river runs through a gorge lined with restored timber mansions, while the tombs of Pontic kings are carved into the cliff above, lit up at night.",
+   h:["The rock-cut Pontic royal tombs","Riverside Ottoman houses (yalıboyu)","Amasya Castle viewpoint"]},
+  {n:"Ankara",r:"Cappadocia & Central Anatolia",t:["City","History"],s:["Spring","Autumn"],d:1,lat:39.9334,lng:32.8597,
+   b:"The capital: Atatürk's mausoleum and a world-class museum.",
+   w:"Often skipped, but worth a day for the solemn scale of Anıtkabir and the superb Museum of Anatolian Civilizations covering Hittites and earlier.",
+   h:["Anıtkabir, Atatürk's mausoleum","Museum of Anatolian Civilizations","The old citadel quarter (Hamamönü)"]},
+  {n:"Konya",r:"Cappadocia & Central Anatolia",t:["Spiritual","History","Culture"],s:["Spring","Autumn"],d:1,lat:37.8746,lng:32.4932,
+   b:"Rumi's city and home of the whirling dervishes.",
+   w:"A devout, dignified city built around the tomb of the poet Rumi, with elegant Seljuk architecture and the famous Sema whirling ceremony.",
+   h:["The Mevlana Museum and Rumi's tomb","A Sema (whirling dervish) ceremony","Seljuk mosques and madrasas"]},
+  {n:"Ihlara Valley",r:"Cappadocia & Central Anatolia",t:["Nature","History","Adventure"],s:["Spring","Summer","Autumn"],d:1,lat:38.25,lng:34.30,
+   b:"A green river canyon lined with rock-cut churches.",
+   w:"A deep volcanic gorge with a stream at the bottom, poplar shade and Byzantine churches cut into the walls. A cool, easy hike near Cappadocia.",
+   h:["Walking the canyon-floor trail","Frescoed cave churches","Lunch on platforms over the river"]},
+  {n:"Hattusa",r:"Cappadocia & Central Anatolia",t:["History"],s:["Spring","Autumn"],d:1,lat:40.01,lng:34.61,
+   b:"Capital of the Hittite Empire, 3,500 years old.",
+   w:"The ruined Bronze Age capital spreads across the hills, with great gates guarded by carved lions and sphinxes and a separate rock sanctuary nearby.",
+   h:["The Lion Gate and city walls","The Yazılıkaya rock sanctuary","The reconstructed mud-brick wall"]},
+  {n:"Mount Nemrut",r:"Eastern & Southeastern Anatolia",t:["History","Nature"],s:["Summer"],d:1,lat:37.98,lng:38.74,
+   b:"Giant stone heads watching the sunrise from a 2,000m peak.",
+   w:"A megalomaniac king built himself a mountaintop tomb ringed by colossal statues of gods. Their toppled heads now sit on the summit, unforgettable at first light.",
+   h:["Sunrise on the east terrace","The fallen colossal heads","The cone-shaped tumulus summit"]},
+  {n:"Gaziantep",r:"Eastern & Southeastern Anatolia",t:["Food","History"],s:["Spring","Autumn"],d:2,lat:37.0662,lng:37.3833,
+   b:"Turkey's food capital: baklava, kebab and Roman mosaics.",
+   w:"If you care about eating, this is the city. World-famous pistachio baklava, deeply spiced kebabs and copper bazaars, plus the stunning Zeugma mosaics.",
+   h:["Zeugma Mosaic Museum and the Gypsy Girl","Baklava at the historic bakeries","The copper and spice bazaars","Pistachios from the surrounding hills"]},
+  {n:"Mardin",r:"Eastern & Southeastern Anatolia",t:["History","Culture","Food"],s:["Spring","Autumn"],d:2,lat:37.3127,lng:40.7350,
+   b:"A honey-stone city stacked above the Mesopotamian plain.",
+   w:"Carved limestone houses cascade down a hillside above the vast plain toward Syria, layered with Arab, Syriac, Kurdish and Armenian history.",
+   h:["The terraced old town at sunset","Deyrulzafaran (Saffron) Monastery","Stone carving and silver workshops","Day trip to the ancient ruins of Dara"]},
+  {n:"Şanlıurfa & Göbekli Tepe",r:"Eastern & Southeastern Anatolia",t:["History","Spiritual","Food"],s:["Spring","Autumn"],d:2,lat:37.1591,lng:38.7969,
+   b:"The world's oldest temple and the city of prophets.",
+   w:"Göbekli Tepe rewrote prehistory, predating Stonehenge by millennia. In Urfa itself, pilgrims feed sacred carp at the pool where Abraham is said to have been born.",
+   h:["Göbekli Tepe, the oldest known temple","Balıklıgöl, the pool of sacred fish","The old bazaar and copper market","Beehive houses at Harran"]},
+  {n:"Van & Akdamar",r:"Eastern & Southeastern Anatolia",t:["Nature","History","Food"],s:["Summer"],d:2,lat:38.4942,lng:43.3800,
+   b:"Turkey's biggest lake, an island church and a legendary breakfast.",
+   w:"A huge blue inland sea ringed by mountains, with a perfect little Armenian church on an island and a breakfast spread so famous it has its own museum.",
+   h:["The Akdamar Island church and its carvings","The classic Van kahvaltı breakfast","Van Castle over the old town","Spotting the white Van cats"]},
+  {n:"Doğubayazıt",r:"Eastern & Southeastern Anatolia",t:["History","Nature"],s:["Summer"],d:1,lat:39.55,lng:44.08,
+   b:"A fairytale palace under the snows of Mount Ararat.",
+   w:"On the road to Iran, the İshak Pasha Palace sits on a bluff with the perfect cone of Ararat behind it, the mountain of the Ark legend.",
+   h:["İshak Pasha Palace","Views of Mount Ararat (Ağrı Dağı)","The remote frontier landscape"]},
+  {n:"Diyarbakır",r:"Eastern & Southeastern Anatolia",t:["History","Culture","Food"],s:["Spring","Autumn"],d:1,lat:37.9144,lng:40.2306,
+   b:"Black basalt walls along the Tigris.",
+   w:"Encircled by some of the longest, most complete city walls in the world, this ancient Tigris city is a stronghold of Kurdish culture and serious eating.",
+   h:["Walking the black basalt walls","The Great Mosque (Ulu Cami)","Hasan Paşa Han for breakfast","Views over the Tigris and the Hevsel Gardens"]},
+  {n:"Kars & Ani",r:"Eastern & Southeastern Anatolia",t:["History","Nature"],s:["Summer"],d:2,lat:40.6167,lng:43.1000,
+   b:"A ghost city of a thousand churches on the border.",
+   w:"Russian-era avenues in Kars, and just outside it the haunting ruins of Ani, a medieval Armenian capital stranded on a windswept plateau against the frontier.",
+   h:["The ruins of Ani at the border","Kars Castle and Baltic-style streets","Local Kars honey and gravyer cheese","Lake Çıldır in winter"]},
+  {n:"Bursa",r:"Istanbul & Marmara",t:["History","Food","Spiritual"],s:["Spring","Autumn","Winter"],d:2,lat:40.1885,lng:29.0610,
+   b:"First Ottoman capital, green mosques, and skiing on Uludağ.",
+   w:"The cradle of the Ottoman state, full of early imperial mosques and tombs, the home of İskender kebab, and a ski mountain rising right behind the city.",
+   h:["The Grand Mosque (Ulu Cami) and Green Tomb","İskender kebab where it was invented","The cable car up Uludağ","Cumalıkızık Ottoman village and thermal baths"]},
+  {n:"Edirne",r:"Istanbul & Marmara",t:["History","Spiritual"],s:["Spring","Autumn"],d:1,lat:41.6771,lng:26.5557,
+   b:"An Ottoman border capital crowned by Sinan's masterpiece.",
+   w:"Before Istanbul, this was the Ottoman capital. The Selimiye Mosque, which the architect Sinan called his finest work, dominates the skyline.",
+   h:["Selimiye Mosque, Sinan's masterpiece","The old bazaars and caravanserais","Kırkpınar oil wrestling in summer"]},
+  {n:"Princes' Islands (Adalar)",r:"Istanbul & Marmara",t:["Nature","Beaches","Culture"],s:["Spring","Summer","Autumn"],d:1,lat:40.8569,lng:29.1289,
+   b:"Car-free islands of pine and sea air off Istanbul.",
+   w:"A short ferry from the city to a string of islands with no cars, just pine forest, old wooden mansions and quiet swimming spots. The classic Istanbul day out.",
+   h:["The ferry ride out across the Marmara","Cycling or walking Büyükada","Swimming off the rocks","Lunch of fresh fish by the water"]},
+  {n:"İznik",r:"Istanbul & Marmara",t:["History","Culture"],s:["Spring","Autumn"],d:1,lat:40.4292,lng:29.7194,
+   b:"A lakeside town behind ancient walls, home of Ottoman tilework.",
+   w:"Once Nicaea of the church councils, now a calm lakeside town famous for the brilliant blue-and-white tiles that decorate Turkey's greatest mosques.",
+   h:["Watching tile masters at work","The Roman and Byzantine walls","Swimming and dining by İznik Lake","Hagia Sophia of İznik"]},
+  {n:"Şile & Ağva",r:"Istanbul & Marmara",t:["Beaches","Nature"],s:["Summer"],d:1,lat:41.1756,lng:29.6128,
+   b:"Istanbul's Black Sea weekend escape of sand and river valleys.",
+   w:"Two hours from the city, where locals go for wide Black Sea beaches, a white lighthouse and small riverside hotels in the green valleys behind Ağva.",
+   h:["Şile's beaches and lighthouse","Boating the rivers around Ağva","Black Sea fish lunch"]},
+  {n:"Patara",r:"Mediterranean",t:["Beaches","History"],s:["Summer"],d:1,lat:36.26,lng:29.32,
+   b:"Eighteen kilometres of empty dune beach behind a Lycian capital.",
+   w:"One of the longest beaches in the Mediterranean, protected for nesting turtles, with the ruins of an important Lycian city scattered in the dunes behind it.",
+   h:["The vast undeveloped beach","The Lycian ruins and parliament building","Turtle nesting season in summer"]},
+  {n:"Saklıkent Gorge",r:"Mediterranean",t:["Nature","Adventure"],s:["Summer"],d:1,lat:36.49,lng:29.39,
+   b:"Wade through an 18km canyon of icy meltwater.",
+   w:"One of the deepest gorges in Europe. You wade through cold, fast water between towering walls, with trout restaurants on platforms at the mouth.",
+   h:["Wading into the cold gorge","Trout lunch on river platforms","Combining it with Tlos ruins"]},
+  {n:"Alanya",r:"Mediterranean",t:["Beaches","History"],s:["Summer"],d:2,lat:36.5444,lng:31.9956,
+   b:"A castle-topped headland over Cleopatra Beach.",
+   w:"A big, sunny resort built around a dramatic rock promontory crowned by a Seljuk castle, with long beaches and sea caves below.",
+   h:["The hilltop castle and Red Tower","Cleopatra Beach","Boat trips to the sea caves"]},
+  {n:"Termessos",r:"Mediterranean",t:["History","Nature"],s:["Spring","Autumn"],d:1,lat:36.98,lng:30.46,
+   b:"Ruins in an eagle's-nest setting that even Alexander avoided.",
+   w:"High in the mountains above Antalya, a fortress city so well defended that Alexander the Great passed it by. The theatre's mountain view is the reward for the climb.",
+   h:["The theatre with its valley view","The tumbled necropolis among pines","The mountain hike up to the site"]},
+  {n:"Gümüşlük",r:"Aegean",t:["Beaches","Food"],s:["Summer"],d:1,lat:37.05,lng:27.23,
+   b:"Bodrum's quiet fishing cove with tables in the water.",
+   w:"At the far end of the Bodrum peninsula, a low-key village where you can swim out to the sunken ruins of ancient Myndos and eat with your feet in the sea.",
+   h:["Wading to Rabbit Island","Seafood tables right on the shore","The famously good sunsets"]},
+  {n:"Pergamon (Bergama)",r:"Aegean",t:["History"],s:["Spring","Autumn"],d:1,lat:39.1208,lng:27.1840,
+   b:"A Hellenistic capital on a steep acropolis, reached by cable car.",
+   w:"One of the great cities of the ancient world, with the steepest theatre of antiquity carved into the hillside and a separate healing sanctuary, the Asklepion, on the plain below. The famous altar now sits in Berlin, but the setting is still spectacular.",
+   h:["The acropolis and its vertiginous theatre","The Asklepion ancient medical centre","The Red Basilica (Kızıl Avlu) in town","The cable car up to the ruins"]},
+  {n:"Aphrodisias",r:"Aegean",t:["History"],s:["Spring","Autumn"],d:1,lat:37.7086,lng:28.7233,
+   b:"A marble city of Aphrodite, with one of the best-preserved stadiums anywhere.",
+   w:"Quieter than Ephesus and arguably more beautiful, a city famed for its school of sculptors and built from the marble quarried right beside it. The stadium for 30,000 is almost perfectly intact.",
+   h:["The vast, intact stadium","The Temple of Aphrodite and Tetrapylon","The Sebasteion reliefs","The excellent on-site sculpture museum"]},
+  {n:"Marmaris",r:"Aegean",t:["Beaches","City","Sailing"],s:["Summer"],d:2,lat:36.8550,lng:28.2740,
+   b:"A big, buzzing resort and one of the main gület-cruise harbours.",
+   w:"Pine-covered hills drop to a huge bay full of yachts. It is lively and built-up around the marina, but it is also the launch point for some of the best blue cruises on the coast.",
+   h:["The marina and castle old town","Blue cruises along the Datça and Gökova coasts","Day boats to quiet bays","Turunç and İçmeler beaches"]},
+  {n:"Dalyan",r:"Aegean",t:["Nature","Beaches","History"],s:["Summer"],d:2,lat:36.8330,lng:28.6420,
+   b:"River boats, a turtle beach and Lycian tombs in the cliff.",
+   w:"A reed-lined river winds past rock tombs carved into the cliff and out to İztuzu, a long protected beach where loggerhead turtles nest. Mud baths and a slow pace complete it.",
+   h:["İztuzu turtle nesting beach","The Kaunos rock tombs seen from the river","The riverside mud baths","Boat trips through the delta"]},
+  {n:"Akyaka",r:"Aegean",t:["Nature","Adventure","Beaches"],s:["Summer"],d:1,lat:37.0560,lng:28.3340,
+   b:"A slow-town on Gökova Bay with kitesurfing and a crystal river.",
+   w:"A protected Cittaslow of traditional wooden houses at the head of Gökova Bay, where the cold Azmak River meets the sea and the afternoon wind makes it a kitesurfing favourite.",
+   h:["Kitesurfing and windsurfing on the bay","A boat up the clear Azmak River","The traditional Ula village architecture"]},
+  {n:"Foça",r:"Aegean",t:["Beaches","Food","Culture"],s:["Summer"],d:1,lat:38.6700,lng:26.7570,
+   b:"An old fishing town of stone houses and monk-seal coves.",
+   w:"Ancient Phocaea is now a relaxed seaside town near İzmir, with a harbour of fish restaurants, old Greek and Ottoman houses and a coastline that still shelters Mediterranean monk seals.",
+   h:["The old harbour and fish tavernas","Coves and islands just offshore","Wandering the stone-house streets"]},
+  {n:"Gökçeada",r:"Aegean",t:["Beaches","Nature","Culture"],s:["Summer"],d:2,lat:40.1700,lng:25.8400,
+   b:"Turkey's largest island, windswept and organic.",
+   w:"A breezy Aegean island off Çanakkale with old Greek hill villages, empty beaches, vineyards and some of the best windsurfing in the country at Aydıncık.",
+   h:["Windsurfing at Aydıncık","The abandoned Greek villages","Quiet beaches and the salt lake","Island wine and olive oil"]},
+  {n:"Aspendos",r:"Mediterranean",t:["History"],s:["Spring","Summer","Autumn"],d:1,lat:36.9390,lng:31.1722,
+   b:"The best-preserved Roman theatre in the world.",
+   w:"The 2nd-century theatre near Antalya is so complete it still hosts opera and ballet in summer. Its acoustics and towering stage wall are astonishing.",
+   h:["The complete Roman theatre","Summer opera and ballet performances","The ancient aqueduct nearby"]},
+  {n:"Perge",r:"Mediterranean",t:["History"],s:["Spring","Autumn"],d:1,lat:36.9617,lng:30.8537,
+   b:"A long colonnaded street and Hellenistic gate towers near Antalya.",
+   w:"A major Pamphylian and Roman city with a grand colonnaded avenue, a stadium, baths and the round Hellenistic gate towers that frame the entrance.",
+   h:["The colonnaded main street","The Hellenistic gate and towers","The stadium and theatre"]},
+  {n:"Phaselis",r:"Mediterranean",t:["History","Beaches","Nature"],s:["Summer","Spring","Autumn"],d:1,lat:36.5236,lng:30.5519,
+   b:"Ancient ruins among the pines on three small harbours.",
+   w:"A Lycian port city scattered through coastal forest, where you can swim off the same beaches the ancient harbours used. Ruins, shade and clear water in one spot.",
+   h:["Swimming in the ancient harbours","The ruined main street and theatre","The pine-shaded coastal setting"]},
+  {n:"Demre (Myra)",r:"Mediterranean",t:["History","Spiritual"],s:["Spring","Autumn"],d:1,lat:36.2589,lng:29.9850,
+   b:"Lycian cliff tombs and the church of the real Santa Claus.",
+   w:"Ancient Myra has a honeycomb of rock-cut tombs above a Roman theatre, and in town stands the church of St Nicholas, the 4th-century bishop who became Father Christmas.",
+   h:["The rock-cut tombs and theatre","The Church of St Nicholas","Boat trips out to Kekova"]},
+  {n:"Göcek",r:"Mediterranean",t:["Sailing","Nature","Beaches"],s:["Summer"],d:2,lat:36.7530,lng:28.9420,
+   b:"A protected bay of marinas and a dozen islands to sail.",
+   w:"Development is capped here, so Göcek stays a low, green sailing town: a cluster of marinas opening onto a bay scattered with islands and coves that make the classic first night of a blue cruise.",
+   h:["A blue cruise through the Twelve Islands","Anchoring in quiet coves","The relaxed marina town"]},
+  {n:"Adana",r:"Mediterranean",t:["Food","City"],s:["Spring","Autumn"],d:1,lat:37.0000,lng:35.3213,
+   b:"The home of the kebab that bears its name.",
+   w:"A hot, big-hearted southern city on the Çukurova plain, built for eating: the spicy Adana kebab, şalgam to drink, plus a giant modern mosque and a Roman stone bridge over the Seyhan.",
+   h:["A proper Adana kebab with şalgam","The Sabancı Central Mosque","The Roman Taşköprü bridge","The lively bazaars"]},
+  {n:"Gallipoli (Gelibolu)",r:"Istanbul & Marmara",t:["History"],s:["Spring","Autumn"],d:1,lat:40.2261,lng:26.2789,
+   b:"The 1915 battlefields above the Dardanelles.",
+   w:"The peninsula where the Çanakkale campaign was fought is now a vast, moving memorial park: trenches, cemeteries and monuments to the Turkish, ANZAC and Allied dead. A natural stop between Istanbul and the Aegean.",
+   h:["ANZAC Cove and Lone Pine","The Turkish 57th Regiment memorial","Atatürk's words to the fallen","Crossing the Dardanelles by ferry"]},
+  {n:"Troy (Troia)",r:"Istanbul & Marmara",t:["History"],s:["Spring","Autumn"],d:1,lat:39.9573,lng:26.2390,
+   b:"The legendary city of the Iliad, layered nine cities deep.",
+   w:"The real Troy is a mound of nine cities built on top of each other over thousands of years. The ruins take some imagination, but the excellent Troy Museum next door brings the whole story to life.",
+   h:["The layered excavations and walls","The modern Troy Museum","The wooden horse replica","Combining it with Çanakkale"]},
+  {n:"Eskişehir",r:"Cappadocia & Central Anatolia",t:["City","Culture"],s:["Spring","Autumn"],d:1,lat:39.7767,lng:30.5206,
+   b:"A young, lively city of riverboats and restored old houses.",
+   w:"A student city that reinvented itself: colourful Odunpazarı houses, gondola-style boats on the Porsuk River, cafes everywhere and workshops carving the local meerschaum stone.",
+   h:["The Odunpazarı old quarter","A boat along the Porsuk River","Meerschaum (lületaşı) carving","The modern art museums"]},
+  {n:"Çatalhöyük",r:"Cappadocia & Central Anatolia",t:["History"],s:["Spring","Autumn"],d:1,lat:37.6660,lng:32.8280,
+   b:"One of the world's first towns, around 9,000 years old.",
+   w:"A Neolithic settlement near Konya where people lived in mud-brick houses entered through the roof, with no streets at all. A landmark in the story of how humans first began to live together.",
+   h:["The excavated Neolithic houses","The reconstructed dwelling","Understanding the dawn of urban life"]},
+  {n:"Lake Tuz (Tuz Gölü)",r:"Cappadocia & Central Anatolia",t:["Nature"],s:["Summer"],d:1,lat:38.7500,lng:33.3800,
+   b:"A vast salt lake that turns pink in summer.",
+   w:"Turkey's second-biggest lake is so shallow and salty that much of it dries to a blinding white crust in summer, tinted pink by algae and dotted with flamingos. A surreal, easy stop between Ankara and Cappadocia.",
+   h:["Walking out onto the salt flats","Pink water and flamingos in summer","Mirror reflections at sunset"]},
+  {n:"Sinop",r:"Black Sea",t:["Beaches","History","Food"],s:["Summer"],d:1,lat:42.0264,lng:35.1551,
+   b:"Turkey's northernmost point, a peninsula of sea and history.",
+   w:"A calm Black Sea town on a slender peninsula, known for its old fortress prison, fresh fish and a coastline of quiet bays. The northernmost spot in the country.",
+   h:["The historic fortress prison","Seafood on the harbour","Quiet beaches around the peninsula"]},
+  {n:"Erzurum",r:"Eastern & Southeastern Anatolia",t:["History","Adventure"],s:["Winter","Summer"],d:1,lat:39.9000,lng:41.2700,
+   b:"A high eastern city of Seljuk stone and powder snow.",
+   w:"At over 1,900m, Erzurum is bitterly cold in winter and home to the Palandöken ski slopes, while its centre holds some of the finest Seljuk monuments in Turkey. Eat the local cağ kebabı.",
+   h:["The Twin Minaret Madrasa (Çifte Minareli)","Skiing at Palandöken","Cağ kebabı, skewered the eastern way","The Yakutiye Madrasa"]},
+  {n:"Sardis (Sart)",r:"Aegean",t:["History"],s:["Spring","Autumn"],d:1,lat:38.4880,lng:28.0400,
+   b:"The Lydian capital where coins were first minted.",
+   w:"The seat of King Croesus, fabulously rich, and the place where the world's first true coins were struck. The ruins include a vast Roman gymnasium, a grand synagogue and the Temple of Artemis.",
+   h:["The restored gymnasium and bath complex","The ancient synagogue","The Temple of Artemis"]},
+  {n:"Sığacık & Teos",r:"Aegean",t:["Beaches","Food","Culture","History"],s:["Summer"],d:1,lat:38.1960,lng:26.7880,
+   b:"A marina inside a castle, and Turkey's first slow town.",
+   w:"Seferihisar was the country's first Cittaslow, and little Sığacık keeps that pace, with a yacht harbour tucked inside Ottoman walls, a Saturday producers' market and the ruins of ancient Teos a short walk away.",
+   h:["The castle harbour and weekend market","The ruins and Temple of Dionysus at Teos","Akkum beach and windsurfing"]},
+  {n:"Kütahya",r:"Aegean",t:["History","Culture"],s:["Spring","Autumn"],d:1,lat:39.4200,lng:29.9850,
+   b:"The tile city, and the best-preserved Temple of Zeus in Anatolia.",
+   w:"After İznik, Kütahya became the heart of Ottoman ceramics, and its workshops still turn out hand-painted tiles. Nearby at Aizanoi stands the most complete Temple of Zeus in Anatolia, beside what may be the world's oldest stock-exchange building.",
+   h:["The çini (tile) workshops and bazaar","The Temple of Zeus at Aizanoi","The old Ottoman houses below the castle"]},
+  {n:"Afyonkarahisar",r:"Aegean",t:["Nature","Food","History"],s:["Spring","Autumn","Winter"],d:1,lat:38.7560,lng:30.5400,
+   b:"Turkey's thermal spa capital, under a black fortress rock.",
+   w:"A volcanic crag topped by a castle gives the city its name, and the springs around it feed some of the best spa hotels in the country. Famous too for its clotted cream, sausage and Turkish delight, and a short hop from the Phrygian rock monuments.",
+   h:["Soaking in the thermal spa resorts","The clotted cream (kaymak) and lokum","The castle climb","The Midas Monument in the Phrygian Valley"]},
+  {n:"Köprülü Canyon",r:"Mediterranean",t:["Adventure","Nature"],s:["Summer"],d:1,lat:37.1800,lng:31.1800,
+   b:"Whitewater rafting through a national-park gorge near Antalya.",
+   w:"The Köprüçay river cuts a cold, green canyon through pine forest, crossed by a Roman bridge and lined with rafting outfitters. The ruins of Selge sit high above it.",
+   h:["Rafting the Köprüçay rapids","The Roman Oluk bridge","The hilltop ruins of Selge"]},
+  {n:"Kızkalesi (Silifke)",r:"Mediterranean",t:["History","Beaches"],s:["Summer"],d:1,lat:36.4640,lng:34.1490,
+   b:"A maiden's castle standing alone in the sea.",
+   w:"A medieval castle sits on a tiny island just off the beach, with its twin on the shore. Around it lie sandy bays and the strange sinkholes known as Heaven and Hell.",
+   h:["Swimming out to the island castle","The shore castle of Korykos","The Cennet ve Cehennem sinkholes"]},
+  {n:"Anamur",r:"Mediterranean",t:["History","Beaches"],s:["Summer"],d:1,lat:36.0760,lng:32.8360,
+   b:"Turkey's southernmost point, with a huge seaside castle.",
+   w:"Off the main tourist trail, Anamur has one of the largest and best-kept medieval castles on the coast, the ruined Roman city of Anemurium beside it, banana groves and quiet beaches.",
+   h:["Mamure Castle on the shore","The ruins of Anemurium","The cape, the southernmost tip of Turkey"]},
+  {n:"Antakya (Hatay)",r:"Eastern & Southeastern Anatolia",t:["Food","History","Spiritual"],s:["Spring","Autumn"],d:2,lat:36.2020,lng:36.1600,
+   b:"Ancient Antioch: a crossroads of faiths and one of Turkey's great food cities.",
+   w:"For two thousand years a meeting point of Arab, Turkish, Greek and Armenian life, with a cuisine to match. The old city was badly hit by the 2023 earthquake and is rebuilding, but the great mosaic museum and St Peter's cave church remain, and the food is still extraordinary.",
+   h:["Hatay Archaeology Museum's Roman mosaics","The cave Church of St Peter","Künefe, hummus and the local mezze","The blended Arab and Anatolian street food"]},
+  {n:"Ahlat",r:"Eastern & Southeastern Anatolia",t:["History"],s:["Summer"],d:1,lat:38.7520,lng:42.4870,
+   b:"A field of monumental Seljuk gravestones on Lake Van.",
+   w:"On the northern shore of Lake Van lies one of the largest medieval Islamic cemeteries in the world, a forest of tall carved headstones and domed tombs from the Seljuk era.",
+   h:["The vast Seljuk cemetery","The domed kümbet tombs","The Lake Van shoreline"]},
+  {n:"Hakkari (Cilo)",r:"Eastern & Southeastern Anatolia",t:["Nature","Adventure"],s:["Summer"],d:2,lat:37.5744,lng:43.7408,
+   b:"Glaciers and turquoise lakes in Turkey's wildest mountains.",
+   w:"The remote Cilo range in the far southeast holds some of the country's last glaciers and a string of intense blue glacial lakes. It is hard to reach and increasingly drawing serious trekkers.",
+   h:["The Cilo glaciers and Sat lakes","High-altitude trekking","The raw frontier scenery"]},
+  {n:"Kayseri (Erciyes)",r:"Cappadocia & Central Anatolia",t:["City","Adventure","History"],s:["Winter","Spring","Autumn"],d:1,lat:38.7300,lng:35.4870,
+   b:"A Seljuk merchant city under a volcano you can ski.",
+   w:"At the foot of Mount Erciyes, with a modern ski resort on its slopes, Kayseri is a brisk commercial city with a black-stone citadel, fine Seljuk tombs and a national reputation for pastırma and sucuk. A useful gateway to Cappadocia.",
+   h:["Skiing on Mount Erciyes","The citadel and Seljuk monuments","Pastırma and sucuk from the bazaar"]},
+  {n:"Sivas",r:"Cappadocia & Central Anatolia",t:["History","Culture"],s:["Spring","Autumn"],d:1,lat:39.7480,lng:37.0170,
+   b:"Seljuk stonework at its finest, and a UNESCO mosque nearby.",
+   w:"Sivas keeps a remarkable cluster of 13th-century Seljuk medreses with intricately carved portals. Within reach is Divriği, whose Great Mosque and Hospital is a UNESCO site famous for its astonishing stone carving.",
+   h:["The Gök and Çifte Minareli medreses","The Şifaiye medical school","The Divriği Great Mosque (UNESCO)"]},
+  {n:"Gordion",r:"Cappadocia & Central Anatolia",t:["History"],s:["Spring","Autumn"],d:1,lat:39.6510,lng:31.9930,
+   b:"The Phrygian capital of King Midas and the Gordian Knot.",
+   w:"West of Ankara, the capital of the Phrygians, tied to the legends of Midas and the knot Alexander cut. Its great royal burial mound is one of the oldest standing wooden structures on earth.",
+   h:["The Midas burial mound (tumulus)","The citadel mound excavations","The site museum"]},
+  {n:"Artvin",r:"Black Sea",t:["Nature","Adventure"],s:["Summer"],d:2,lat:41.1820,lng:41.8190,
+   b:"Steep green valleys and whitewater in the northeast corner.",
+   w:"Tucked against Georgia, Artvin is all plunging valleys, highland pastures and the Çoruh, one of the world's best rafting rivers. The Karagöl lake and the highland festivals are the draws.",
+   h:["Rafting the Çoruh River","The Karagöl-Sahara highlands","The yayla (highland) culture"]},
+  {n:"Kastamonu",r:"Black Sea",t:["History","Culture","Nature"],s:["Spring","Autumn","Winter"],d:1,lat:41.3760,lng:33.7760,
+   b:"A timeless Ottoman town below pine mountains.",
+   w:"One of the best-preserved old towns in the western Black Sea, full of wooden mansions and mosques below a castle, with the Ilgaz ski slopes and the deep forests of the Küre Mountains close by.",
+   h:["The old town and its mansions","The hilltop castle","Skiing or hiking around Ilgaz","The Küre Mountains national park"]}
+];
+
+// ---------- Local food + rough cost layer ----------
+// cost: 1 Budget, 2 Moderate, 3 Higher. pd = rough mid-range EUR per person per day.
+const EXTRA = {
+  "Istanbul":{cost:2,pd:80,meal:"€8-14",food:["Balık ekmek by the Galata Bridge","Midye dolma and kokoreç street food","A long Turkish breakfast in Beşiktaş"]},
+  "Cappadocia (Göreme)":{cost:2,pd:75,tip:"A sunrise balloon flight is about €180-250 extra.",food:["Testi kebabı, the sealed-pot stew","Local Cappadocian wines","Gözleme and village breakfasts"]},
+  "Pamukkale & Hierapolis":{cost:2,pd:50,food:["Denizli saç kavurma","Köy kahvaltısı, the village breakfast","Gözleme by the springs"]},
+  "Ephesus (Efes)":{cost:2,pd:50,food:["Çöp şiş skewers in Selçuk","Şirince fruit wines nearby","Aegean herbs and olive oil meze"]},
+  "Bodrum":{cost:3,pd:110,food:["Fresh fish and meze on the marina","Samphire (deniz börülcesi) salad","Bodrum mandarin desserts and lokma"]},
+  "Fethiye":{cost:2,pd:60,food:["Pick fish at the market, have it cooked","Tahinli pide","Spring green almonds (çağla)"]},
+  "Ölüdeniz":{cost:2,pd:65,food:["Beachside grilled fish","Gözleme and fresh juice","Aegean meze"]},
+  "Kaş":{cost:2,pd:65,food:["Seafood by the harbour","Almond paste (badem ezmesi)","Lycian herb salads"]},
+  "Kalkan":{cost:3,pd:95,food:["Rooftop seafood dinners","Slow-cooked tandır lamb","Mediterranean meze spreads"]},
+  "Antalya":{cost:2,pd:60,food:["Antalya piyaz with tahini","Şiş köfte and tandır","Hibeş, the tahini-cumin dip"]},
+  "Olympos & Çıralı":{cost:2,pd:50,food:["Treehouse home cooking","Gözleme and village honey","Fresh orange juice from the groves"]},
+  "Side":{cost:2,pd:60,food:["Grilled sea bass and bream","Manavgat river trout","Antalya-style meze"]},
+  "Kekova":{cost:2,pd:55,food:["Fresh fish on the boat trips","Köy gözleme at Üçağız","Citrus and herbs"]},
+  "Çeşme & Alaçatı":{cost:3,pd:100,food:["Çeşme kumru sandwich","Sakız (mastic) ice cream and desserts","Wild herb (ot) dishes in Alaçatı"]},
+  "İzmir":{cost:2,pd:60,food:["Boyoz and gevrek for breakfast","Kumru sandwich","İzmir köfte and söğüş"]},
+  "Şirince":{cost:2,pd:50,food:["The village fruit wines","Köy kahvaltısı with local jams","Olive oil dishes and gözleme"]},
+  "Ayvalık & Cunda":{cost:2,pd:55,food:["The original Ayvalık tost","Fried sardines (sardalya)","Everything in local olive oil"]},
+  "Bozcaada":{cost:2,pd:70,food:["Island wine","Tomato jam (domates reçeli)","Fresh seafood"]},
+  "Assos (Behramkale)":{cost:2,pd:55,food:["Harbour-side seafood","Local olive oil and herbs","Aegean meze"]},
+  "Datça":{cost:2,pd:65,food:["Datça almonds and almond paste","Fresh seafood","Thyme honey"]},
+  "Kuşadası":{cost:2,pd:55,food:["Calamari and grilled fish","Aegean meze","Söğüş and street snacks"]},
+  "Priene, Miletus & Didyma":{cost:1,pd:45,food:["Çöp şiş skewers","Aydın figs","Olive oil vegetable dishes"]},
+  "Trabzon (Sumela)":{cost:1,pd:45,food:["Hamsi (anchovy) cooked every way","Kuymak / muhlama, the cheese fondue","Akçaabat köfte and Black Sea pide"]},
+  "Ayder Plateau (Rize)":{cost:1,pd:45,food:["Muhlama by the hot springs","Rize tea, endlessly","Highland honey and butter"]},
+  "Uzungöl":{cost:1,pd:45,food:["Lakeside trout (alabalık)","Muhlama and corn bread","Mountain honey"]},
+  "Safranbolu":{cost:1,pd:45,food:["Saffron lokum and desserts","Peruhi, the local mantı","Safranbolu bağ yaprağı sarma"]},
+  "Amasra":{cost:1,pd:45,food:["Amasra salatası, the famous salad","Black Sea fresh fish","Su böreği"]},
+  "Amasya":{cost:1,pd:40,food:["Amasya apples","Keşkek","Çiçek bamya, dried okra soup"]},
+  "Ankara":{cost:2,pd:55,food:["Ankara tava, rice and lamb","Döner done properly","Beypazarı kurusu biscuits nearby"]},
+  "Konya":{cost:1,pd:45,food:["Etli ekmek, the long flatbread","Fırın kebabı, oven lamb","Tirit and höşmerim"]},
+  "Ihlara Valley":{cost:1,pd:40,food:["Trout on the canyon-floor platforms","Gözleme","Village ayran"]},
+  "Hattusa":{cost:1,pd:40,food:["Çorum leblebi, roasted chickpeas","Çorum mantısı","Village köfte"]},
+  "Mount Nemrut":{cost:1,pd:40,food:["Adıyaman çiğ köfte","Lahmacun and kebab","Besni grapes and pekmez"]},
+  "Gaziantep":{cost:1,pd:45,food:["Pistachio baklava at its source","Beyran soup for breakfast","Katmer with pistachio and cream","Ali nazik kebab"]},
+  "Mardin":{cost:2,pd:50,food:["Kaburga dolması, stuffed lamb ribs","İçli köfte and sembusek","Süryani wine and almond coffee"]},
+  "Şanlıurfa & Göbekli Tepe":{cost:1,pd:40,food:["Urfa kebab and liver (ciğer)","The original çiğ köfte","Mırra, the bitter coffee"]},
+  "Van & Akdamar":{cost:1,pd:40,food:["The legendary Van breakfast","Otlu peynir, herbed cheese","Murtuğa and cacık"]},
+  "Doğubayazıt":{cost:1,pd:38,food:["Abdigör köftesi","Eastern-style kebab","Highland honey"]},
+  "Diyarbakır":{cost:1,pd:40,food:["Kaburga dolması and meftune","Liver kebab (ciğer)","Diyarbakır watermelon in summer","Kadayıf dolması"]},
+  "Kars & Ani":{cost:1,pd:42,food:["Kars gravyer and kaşar cheese","Kars honey","Roast goose (kaz) in winter"]},
+  "Bursa":{cost:2,pd:55,food:["İskender kebab where it was invented","Candied chestnuts (kestane şekeri)","İnegöl köfte nearby"]},
+  "Edirne":{cost:1,pd:45,food:["Edirne tava ciğeri, fried liver","Almond paste (badem ezmesi)","Local kaşar cheese"]},
+  "Princes' Islands (Adalar)":{cost:2,pd:60,food:["Fresh fish by the water","Gözleme and ice cream","A leisurely island breakfast"]},
+  "İznik":{cost:1,pd:45,food:["Lake fish from İznik Gölü","İznik olives and olive oil","Village köfte"]},
+  "Şile & Ağva":{cost:2,pd:55,food:["Black Sea grilled fish","Şile böreği","Gözleme by the river"]},
+  "Patara":{cost:1,pd:50,food:["Gözleme and village breakfast","Grilled fish nearby","Citrus from the plain"]},
+  "Saklıkent Gorge":{cost:1,pd:45,food:["Trout grilled over the river","Gözleme and ayran","Village salads"]},
+  "Alanya":{cost:2,pd:55,food:["Fresh seafood","Alanya bananas and citrus","Şiş kebab"]},
+  "Termessos":{cost:1,pd:50,food:["Pack a picnic for the climb","Antalya piyaz nearby","Gözleme at the park gate"]},
+  "Gümüşlük":{cost:3,pd:90,food:["Seafood with your feet in the water","Samphire salad","Aegean meze at sunset"]},
+  "Pergamon (Bergama)":{cost:1,pd:45,food:["Bergama köftesi","Tava cheese and gözleme","Aegean olive oil dishes"]},
+  "Aphrodisias":{cost:1,pd:40,food:["Çöp şiş at the site cafes","Gözleme","Local olive oil and herbs"]},
+  "Marmaris":{cost:2,pd:80,food:["Seafood on the marina","Muğla pine honey (çam balı)","Citrus and almonds"]},
+  "Dalyan":{cost:2,pd:70,food:["Delta sea bass and blue crab","Calamari","Köyceğiz honey"]},
+  "Akyaka":{cost:2,pd:65,food:["Gökova bay fish","Muğla pine honey","Samphire and meze"]},
+  "Foça":{cost:2,pd:55,food:["Foça papalina, fried sprats","Olive oil dishes and artichokes","Fresh fish meze"]},
+  "Gökçeada":{cost:2,pd:55,food:["Island goat and dimi cheese","Organic olive oil","Dibek coffee"]},
+  "Aspendos":{cost:1,pd:45,food:["Antalya piyaz","Şiş köfte nearby","Gözleme at the entrance"]},
+  "Perge":{cost:1,pd:45,food:["Antalya piyaz","Tandır lamb","Şiş kebab"]},
+  "Phaselis":{cost:1,pd:50,food:["A picnic on the ancient beaches","Kemer seafood nearby","Gözleme and ayran"]},
+  "Demre (Myra)":{cost:1,pd:45,food:["Demre tomatoes and citrus","Gözleme","Grilled fish toward Kekova"]},
+  "Göcek":{cost:3,pd:100,food:["Seafood by the marina","Muğla pine honey","Bay-side meze"]},
+  "Adana":{cost:1,pd:45,food:["Adana kebab at the source, with şalgam","Bici bici and taş kadayıf for dessert","Şırdan for the brave"]},
+  "Gallipoli (Gelibolu)":{cost:1,pd:45,food:["Gelibolu sardines","Peynir helvası","Local kaşar and olives"]},
+  "Troy (Troia)":{cost:1,pd:45,food:["Ezine cheese, the country's best","Çanakkale peynir helvası","Sardines on the strait"]},
+  "Eskişehir":{cost:2,pd:50,food:["Çiğbörek (çibörek), the meat pastry","Met helva","Poppy-seed (haşhaşlı) breads"]},
+  "Çatalhöyük":{cost:1,pd:40,food:["Konya etli ekmek nearby","Fırın kebabı","Village ayran"]},
+  "Lake Tuz (Tuz Gölü)":{cost:1,pd:40,food:["Roadside lokanta dishes","Döner and ayran","Local pekmez"]},
+  "Sinop":{cost:1,pd:45,food:["Black Sea fish, mezgit and hamsi","Nokul, the stuffed pastry","Sinop mantısı"]},
+  "Erzurum":{cost:1,pd:45,food:["Cağ kebabı, the eastern döner","Kadayıf dolması","Civil cheese and su böreği"]},
+  "Sardis (Sart)":{cost:1,pd:45,food:["Salihli odun köfte","Manisa-region kebab","Local olive oil dishes"]},
+  "Sığacık & Teos":{cost:2,pd:60,food:["Seafood at the harbour","Wild herbs (ot kavurma)","Market cheeses and olive oil"]},
+  "Kütahya":{cost:1,pd:45,food:["Tarhana soup","Gömbe and village breads","Region honey and walnuts"]},
+  "Afyonkarahisar":{cost:2,pd:55,food:["Afyon kaymak with honey","Afyon sucuk, the sausage","Ekmek kadayıfı and lokum"]},
+  "Köprülü Canyon":{cost:1,pd:50,food:["Grilled trout by the rapids","Gözleme and ayran","Pine honey"]},
+  "Kızkalesi (Silifke)":{cost:1,pd:50,food:["Mersin tantuni","Silifke yoghurt","Kerebiç and cezerye"]},
+  "Anamur":{cost:1,pd:45,food:["Anamur bananas","Fresh seafood","Tropical fruit from the plain"]},
+  "Antakya (Hatay)":{cost:1,pd:45,food:["Antakya künefe, the original","Warm humus with butter","Tepsi kebabı and oruk"]},
+  "Ahlat":{cost:1,pd:40,food:["Otlu peynir, herbed cheese","Lake fish","Eastern village breakfast"]},
+  "Hakkari (Cilo)":{cost:1,pd:40,food:["Highland honey, among Turkey's finest","Eastern kebab and dane","Village dairy"]},
+  "Kayseri (Erciyes)":{cost:2,pd:50,food:["Kayseri mantısı, the tiny ravioli","Pastırma and sucuk","Yağlama and gilaburu juice"]},
+  "Sivas":{cost:1,pd:42,food:["Sivas köftesi","Madımak, the herb stew","Local katmer and çörek"]},
+  "Gordion":{cost:1,pd:40,food:["Roadside döner and pide","Beypazarı kurusu nearby","Ankara tava in the city"]},
+  "Artvin":{cost:1,pd:45,food:["Muhlama and Black Sea pide","Borçka and Macahel honey","Kete and corn bread"]},
+  "Kastamonu":{cost:1,pd:45,food:["Kastamonu etli ekmek","Banduma, the wedding dish","Çekme helva and Taşköprü garlic"]}
+};
+const COSTMEAL={1:"€4-7",2:"€7-12",3:"€11-18"};
+const COSTLABEL={1:"Budget",2:"Moderate",3:"Higher"};
+
+// ---------- Surprising facts, framed for a local ----------
+const FACTS = {
+  "Istanbul":"The Bosphorus flows in two directions at once: salty Mediterranean water runs along the seabed toward the Black Sea while fresher surface water flows the other way, a double current sailors have used for centuries.",
+  "Cappadocia (Göreme)":"Derinkuyu's underground city, deep enough to shelter 20,000 people, was rediscovered only in 1963 when a local knocked through a wall in his house and found a hidden tunnel.",
+  "Pamukkale & Hierapolis":"The temple's 'Gateway to Hell', the Ploutonion, is real: it still vents carbon dioxide that kills birds and insects, which ancient priests used to make sacrifices die as if by divine will.",
+  "Ephesus (Efes)":"Ephesus was a great harbour city, but the river silted up so badly that the sea is now about 5 km away, leaving the ancient docks stranded inland.",
+  "Bodrum":"Bodrum Castle was partly built from the rubble of the Mausoleum of Halicarnassus, one of the Seven Wonders of the ancient world and the source of the very word 'mausoleum'.",
+  "Fethiye":"Fethiye is named after Fethi Bey, one of the first Ottoman aviators, who died in a 1914 crash; until then the town was called Megri.",
+  "Ölüdeniz":"The name Ölüdeniz, 'dead sea', has nothing to do with salt: the lagoon stays mirror-calm even when the open sea is storming, which is how it earned the name.",
+  "Kaş":"From Kaş you can see, and take a short boat to, the Greek island of Meis (Kastellorizo) barely 2 km offshore, the most far-flung inhabited Greek island, sitting right against the Turkish coast.",
+  "Kalkan":"Kalkan was a Greek trading port called Kalamaki until 1923; the stone houses now turned into rooftop restaurants were left behind in the population exchange.",
+  "Antalya":"Just outside the city, Karain Cave was lived in for hundreds of thousands of years, one of the oldest known human dwellings in all of Anatolia.",
+  "Olympos & Çıralı":"The flames of the Chimaera have burned non-stop for thousands of years; ancient sailors steered by them, and they appear in texts over 2,000 years old.",
+  "Side":"The name Side means 'pomegranate' in an old Anatolian tongue, and in Roman times the town was one of the Mediterranean's biggest slave-trading ports.",
+  "Kekova":"Kekova's underwater Lycian ruins sank in earthquakes nearly 2,000 years ago; today swimming directly over the sunken city is banned to protect it.",
+  "Çeşme & Alaçatı":"In the bay off Çeşme, the Ottoman navy was almost completely destroyed by the Russian fleet in 1770, one of the worst naval defeats in Ottoman history.",
+  "İzmir":"Ancient Smyrna is one of the oldest cities in the Mediterranean and was long claimed as Homer's birthplace; locals even nicknamed the poet Melesigenes after the city's Meles stream.",
+  "Şirince":"The village used to be called Çirkince, 'ugly', supposedly so outsiders would stay away; it was only renamed Şirince, 'pretty', in 1926.",
+  "Ayvalık & Cunda":"After the 1923 exchange, Ayvalık and Cunda were resettled with Muslims from Crete, and some of their descendants still speak Cretan Greek today.",
+  "Bozcaada":"Bozcaada is one of only two Aegean islands Turkey kept under the 1923 Lausanne Treaty; in legend it is where the Greek fleet hid while Troy fell for the wooden horse.",
+  "Assos (Behramkale)":"Aristotle founded a school and lived in Assos for three years, even marrying the local ruler's niece, before leaving to tutor Alexander the Great.",
+  "Datça":"Ancient Knidos at the peninsula's tip displayed the first great nude statue of a goddess, Praxiteles' Aphrodite, so famous that people sailed across the sea just to see it.",
+  "Kuşadası":"Kuşadası means 'Bird Island' after the little fortified islet by the harbour, which was once a lair for Mediterranean corsairs.",
+  "Priene, Miletus & Didyma":"Miletus gave the world its first philosopher, Thales, and the grid street plan: the 'Hippodamian' layout used in cities ever since was invented here.",
+  "Trabzon (Sumela)":"The Roman world did not end with Istanbul in 1453: the small Empire of Trebizond held out in Trabzon until 1461, making it the very last Byzantine state to fall.",
+  "Ayder Plateau (Rize)":"The region produces 'deli bal', mad honey from rhododendron flowers that is mildly hallucinogenic; ancient armies marching through here were once knocked senseless by eating it.",
+  "Uzungöl":"Uzungöl is not an ancient lake: it formed when a landslide blocked the valley stream, and it only became a tourism magnet in the last couple of decades.",
+  "Safranbolu":"Safranbolu's Ottoman streets survived intact because the railways and highways passed it by; being left behind is exactly what saved it for UNESCO.",
+  "Amasra":"Amasra is named after Amastris, a Persian princess and niece of Darius III, and the town appears under an older name in Homer's Iliad.",
+  "Amasya":"Amasya was the birthplace of Strabo, the geographer who mapped the ancient world, and the city where Ottoman crown princes were sent to learn how to rule.",
+  "Ankara":"The word 'Angora', as in Angora wool, cats and rabbits, simply comes from Ankara's old name; the city's long-haired goats made it world-famous long before it became the capital.",
+  "Konya":"Rumi, claimed by so many as Konya's own, was actually born in Balkh in today's Afghanistan and wrote his greatest poetry in Persian.",
+  "Ihlara Valley":"This green gorge hid over a hundred rock-cut churches and, in Byzantine times, a monastic community said to number in the tens of thousands.",
+  "Hattusa":"The Hittites who ruled from here signed the world's first known peace treaty, the Treaty of Kadesh with Egypt; a copy of it hangs today at the United Nations in New York.",
+  "Mount Nemrut":"King Antiochus built this summit to seat himself among the gods, but his actual tomb has never been found; it is thought to lie inside the mound, which cannot be dug without collapsing it.",
+  "Gaziantep":"The 'Gazi' in Gaziantep was awarded for the city's brutal year-long resistance in the War of Independence; today it is also UNESCO's first Turkish City of Gastronomy.",
+  "Mardin":"In villages around Mardin people still speak a form of Aramaic, the language of Jesus, and the nearby Deyrulzafaran monastery was a seat of the Syriac church for over six centuries.",
+  "Şanlıurfa & Göbekli Tepe":"Göbekli Tepe is about 12,000 years old, raised 6,000 years before Stonehenge and before farming, pottery or writing; it forced historians to rethink how civilisation began.",
+  "Van & Akdamar":"Lake Van is so alkaline you can almost wash laundry in it without soap, and its famous white cats often have one blue and one amber eye and, unusually, love to swim.",
+  "Doğubayazıt":"A boat-shaped rock formation near Doğubayazıt, the Durupınar site, is claimed by some to be the petrified remains of Noah's Ark, resting in the shadow of Mount Ararat.",
+  "Diyarbakır":"Diyarbakır's black basalt walls are among the longest surviving city walls after the Great Wall of China, and its legendary watermelons once grew past 50 kg, fed with pigeon droppings.",
+  "Kars & Ani":"Kars spent about 40 years under Russian rule before 1918, which is why its centre looks oddly Baltic; nearby Ani was once a city of 100,000 known as 'the city of 1,001 churches'.",
+  "Bursa":"The shadow-puppet pair Karagöz and Hacivat were said to be real workers in Bursa whose constant joking so distracted a mosque's builders that they were executed, then immortalised in comedy.",
+  "Edirne":"Each minaret of the Selimiye has three separate spiral staircases so three muezzins can climb without ever meeting, and the town's Kırkpınar oil-wrestling is the world's oldest continuous sporting event.",
+  "Princes' Islands (Adalar)":"The islands are named for the Byzantine princes exiled, and often blinded, in their monasteries; much later Leon Trotsky spent four years of his exile on Büyükada.",
+  "İznik":"İznik was ancient Nicaea, where the Christian creed was set in 325 AD; in 2014 a lost early church was even rediscovered submerged just offshore beneath the lake.",
+  "Şile & Ağva":"Ağva sits between two rivers, and its name is thought to come from the Latin 'aqua viva', living water; Şile next door is known across Turkey for its airy hand-woven cloth.",
+  "Patara":"Patara was capital of the Lycian League, an ancient federation whose weighted-vote council was praised in the US Federalist Papers as a model for American democracy; St Nicholas was also born here.",
+  "Saklıkent Gorge":"Saklıkent means 'hidden city', and the canyon is one of the deepest in Europe; its water stays freezing even in August because it comes straight from underground snowmelt.",
+  "Alanya":"Alanya was the winter capital of the Seljuk sultan Alaeddin Keykubad in the 1200s, who gave it its name, and the air inside its Damlataş cave is still used to treat asthma.",
+  "Termessos":"Termessos is one of the very few cities Alexander the Great failed to conquer; he took one look at its mountain defences and marched on rather than risk a siege.",
+  "Gümüşlük":"Gümüşlük stayed low-rise and unspoiled because the ancient city of Myndos lies beneath it, so building is banned; you can even wade out over a sunken Roman causeway.",
+  "Pergamon (Bergama)":"The word 'parchment' comes from Pergamon: when Egypt stopped selling it papyrus to hobble its library, the city perfected writing on treated animal skin instead.",
+  "Aphrodisias":"Aphrodisias ran one of the ancient world's great sculpture schools; its artists signed their marble works and shipped them across the whole Roman Empire from the quarry next door.",
+  "Marmaris":"Suleiman the Magnificent massed his army at Marmaris in 1522 to launch the conquest of Rhodes, and the small castle above the harbour was built on his orders.",
+  "Dalyan":"İztuzu beach was saved from a planned hotel in the 1980s by a campaign to protect its loggerhead turtles, a fight that became a landmark for conservation in Turkey.",
+  "Akyaka":"Akyaka's whole wooden-house look came from one self-taught builder, Nail Çakırhan, who won the prestigious Aga Khan Architecture Award in 1983 without ever holding an architecture degree.",
+  "Foça":"The seafarers of ancient Phocaea founded the city of Marseille in France around 600 BC; the rocky islets off Foça are also tied to the Sirens of Homer's Odyssey.",
+  "Gökçeada":"Gökçeada is Turkey's largest island and was declared the country's first organic 'slow island'; its old Greek hill villages still come alive each summer with returning families and their festivals.",
+  "Aspendos":"Aspendos survived almost perfectly because the Seljuks later reused it as a palace; its acoustics are so good that a whisper on the stage still reaches the top row.",
+  "Perge":"Perge was the home of Apollonius, the ancient mathematician who first described the ellipse, parabola and hyperbola, the conic sections still taught in maths class today.",
+  "Phaselis":"Phaselis was such a trading town that ancient writers joked its people would sell anything; Alexander the Great wintered here and the city crowned him with gold.",
+  "Demre (Myra)":"St Nicholas, the real Santa Claus, was bishop here, but in 1087 Italian merchants stole his bones and shipped them to Bari, so Santa's remains mostly rest in Italy today.",
+  "Göcek":"One of Göcek's bays is named after the painter Bedri Rahmi Eyüboğlu, who painted a fish on a rock there in the 1970s; the whole area is protected, so there are no high-rise hotels.",
+  "Adana":"Adana's Roman Taşköprü has carried traffic over the Seyhan for around 1,900 years, making it one of the oldest bridges still in everyday use anywhere in the world.",
+  "Gallipoli (Gelibolu)":"Gallipoli is where Mustafa Kemal made his name; in one battle a piece of shrapnel struck the watch in his breast pocket and saved his life, a watch he later gave away as a gift.",
+  "Troy (Troia)":"Troy was dismissed as pure legend until the 1870s, when Schliemann dug it up and smuggled out a hoard he called 'Priam's Treasure', most of which ended up in Moscow after WWII.",
+  "Eskişehir":"Eskişehir sits on the world's main deposits of meerschaum, the soft white 'sea foam' stone carved into prized smoking pipes and found almost nowhere else on earth.",
+  "Çatalhöyük":"Çatalhöyük may hold the world's oldest map: a 9,000-year-old wall painting that seems to show the town's houses below an erupting volcano, and its people buried their dead beneath the floors they slept on.",
+  "Lake Tuz (Tuz Gölü)":"Lake Tuz provides much of Turkey's table salt and nearly vanishes into a walkable crust in summer, yet it is also one of the world's largest breeding colonies of flamingos.",
+  "Sinop":"Sinop was the birthplace of Diogenes, the philosopher who lived in a barrel and famously told Alexander the Great to step aside and stop blocking his sunlight.",
+  "Erzurum":"It was at the Erzurum Congress in 1919 that Mustafa Kemal set the course for the War of Independence; the city's altitude also gives it some of the longest, coldest winters in Turkey.",
+  "Sardis (Sart)":"The saying 'rich as Croesus' comes from Sardis's own King Croesus, and it was here, around 600 BC, that the world's first coins were minted, effectively inventing money.",
+  "Sığacık & Teos":"Ancient Teos, next to Sığacık, hosted the world's first known actors' guild, a kind of ancient stage-performers' union devoted to Dionysus, god of wine and theatre.",
+  "Kütahya":"When İznik's kilns faded, Kütahya became Turkey's tile capital, and its ceramics travelled far: Kütahya tiles even line parts of the Dome of the Rock in Jerusalem.",
+  "Afyonkarahisar":"Afyon literally means 'opium': the area legally grows poppies for the world's medical morphine, processed at a state factory here under tight international licence.",
+  "Köprülü Canyon":"The Roman bridge still arching over the gorge is around 2,000 years old, and the ancient city of Selge above it was once rich enough to mint its own coins.",
+  "Kızkalesi (Silifke)":"Near here, in 1190, the German emperor Frederick Barbarossa drowned crossing a small river on the Third Crusade; the island castle carries the legend of a princess and a snake hidden in a fruit basket.",
+  "Anamur":"Cape Anamur is the southernmost tip of mainland Turkey, and its subtropical warmth makes this the country's banana capital, with groves running right down to the sea.",
+  "Antakya (Hatay)":"It was in ancient Antioch that the followers of Jesus were first called 'Christians', and in modern times Hatay was briefly its own country, the Republic of Hatay, before joining Turkey in 1939.",
+  "Ahlat":"Ahlat lies near the plain of Malazgirt, where the 1071 victory opened Anatolia to the Turks; its giant Seljuk gravestones are carved with a craftsmanship found almost nowhere else.",
+  "Hakkari (Cilo)":"The Cilo range holds Turkey's last big glaciers and its second-highest peak after Ararat; it is so remote and rugged that much of it was mapped in detail only recently.",
+  "Kayseri (Erciyes)":"The soft rock that makes Cappadocia's fairy chimneys came from eruptions of Mount Erciyes, the volcano looming over Kayseri; locals are also famous nationwide for their sharp trading instincts.",
+  "Sivas":"The 1919 Sivas Congress helped lay the foundation of the Republic, and the Divriği mosque nearby is famous for carvings so unusual that at certain hours their shadows are said to form the silhouette of a praying figure.",
+  "Gordion":"This is where Alexander the Great is said to have cut the Gordian Knot with his sword; King Midas of the golden touch was a real ruler here, and his burial mound is one of the oldest wooden structures still standing on earth.",
+  "Artvin":"Hidden in Artvin's valleys are beautiful medieval Georgian churches from when this corner belonged to the Georgian kingdom, and the province is one of the rainiest, most biodiverse in Turkey.",
+  "Kastamonu":"It was in Kastamonu in 1925 that Atatürk first publicly introduced the Hat Reform, and the town's ox-cart convoys, often driven by women, were a vital supply line in the War of Independence."
+};
+
+DATA.forEach(d=>{ const e=EXTRA[d.n]; if(e) Object.assign(d,e); if(FACTS[d.n]) d.fact=FACTS[d.n]; if(!d.cost) d.cost=2; if(!d.pd) d.pd=55; if(!d.meal) d.meal=COSTMEAL[d.cost]; if(!d.food) d.food=[]; if(!d.fact) d.fact=""; });
+
+// ---------- State ----------
+let activeRegions = new Set();
+let activeTypes = new Set();
+let activeSeasons = new Set();
+let activeCost = new Set();
+let query = "";
+let view = "grid";
+const shortlist = new Map(); // in-memory only
+
+const ALL_TYPES = [...new Set(DATA.flatMap(d=>d.t))].sort();
+const ALL_SEASONS = ["Spring","Summer","Autumn","Winter"];
+
+// ---------- Pattern generator (per region, deterministic) ----------
+function patternSVG(d){
+  const c = REGIONS[d.r];
+  const c2 = shade(c, -26);
+  // deterministic angle from name
+  let seed=0; for(const ch of d.n) seed += ch.charCodeAt(0);
+  const ang = (seed%360);
+  const dots = `data:image/svg+xml;utf8,`+encodeURIComponent(
+    `<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'>
+      <g fill='rgba(255,255,255,0.16)'>
+        <circle cx='10' cy='10' r='2.4'/><circle cx='30' cy='30' r='2.4'/>
+        <path d='M20 6 l3 3 -3 3 -3 -3z'/><path d='M0 26 l3 3 -3 3 -3 -3z'/><path d='M40 26 l3 3 -3 3 -3 -3z'/>
+      </g></svg>`);
+  return `background:linear-gradient(${ang}deg, ${c}, ${c2}); background-image:url("${dots}"), linear-gradient(${ang}deg, ${c}, ${c2});`;
+}
+function shade(hex,p){
+  const n=parseInt(hex.slice(1),16);let r=(n>>16)+p,g=((n>>8)&255)+p,b=(n&255)+p;
+  r=Math.max(0,Math.min(255,r));g=Math.max(0,Math.min(255,g));b=Math.max(0,Math.min(255,b));
+  return '#'+((r<<16)|(g<<8)|b).toString(16).padStart(6,'0');
+}
+
+// ---------- Build filter chips ----------
+function buildChips(){
+  const rc = document.getElementById('regionChips');
+  Object.keys(REGIONS).forEach(r=>{
+    const el=document.createElement('button');
+    el.className='chip region';el.style.setProperty('--region-c',REGIONS[r]);
+    el.innerHTML=`<span class="swatch" style="background:${REGIONS[r]}"></span>${r}`;
+    el.onclick=()=>{toggleSet(activeRegions,r,el);render();};
+    rc.appendChild(el);
+  });
+  const tc=document.getElementById('typeChips');
+  ALL_TYPES.forEach(t=>{
+    const el=document.createElement('button');el.className='chip';el.textContent=t;
+    el.onclick=()=>{toggleSet(activeTypes,t,el);render();};tc.appendChild(el);
+  });
+  const sc=document.getElementById('seasonChips');
+  ALL_SEASONS.forEach(s=>{
+    const el=document.createElement('button');el.className='chip';el.textContent=s;
+    el.onclick=()=>{toggleSet(activeSeasons,s,el);render();};sc.appendChild(el);
+  });
+  const cc=document.getElementById('costChips');
+  [1,2,3].forEach(n=>{
+    const el=document.createElement('button');el.className='chip';
+    el.innerHTML=`<span style="color:var(--gold)">${'€'.repeat(n)}</span> ${COSTLABEL[n]}`;
+    el.onclick=()=>{toggleSet(activeCost,n,el);render();};cc.appendChild(el);
+  });
+}
+function toggleSet(set,val,el){ if(set.has(val)){set.delete(val);el.classList.remove('on');}else{set.add(val);el.classList.add('on');} }
+
+// ---------- Filtering ----------
+function filtered(){
+  return DATA.filter(d=>{
+    if(activeRegions.size && !activeRegions.has(d.r)) return false;
+    if(activeTypes.size && ![...activeTypes].every(t=>d.t.includes(t))) return false;
+    if(activeSeasons.size && !d.s.some(s=>activeSeasons.has(s))) return false;
+    if(activeCost.size && !activeCost.has(d.cost)) return false;
+    if(query){
+      const hay=(d.n+" "+d.r+" "+d.t.join(" ")+" "+d.b+" "+d.w+" "+(d.food||[]).join(" ")+" "+(d.fact||"")).toLowerCase();
+      if(!hay.includes(query)) return false;
+    }
+    return true;
+  });
+}
+
+// ---------- Render ----------
+function render(){
+  const list=filtered();
+  document.getElementById('resN').textContent=list.length;
+  view==="grid"?renderGrid(list):renderMap(list);
+}
+function renderGrid(list){
+  const g=document.getElementById('grid');g.innerHTML="";
+  if(!list.length){
+    g.innerHTML=`<div class="empty" style="grid-column:1/-1"><h3>No matches</h3><p>Try removing a filter or clearing your search.</p></div>`;return;
+  }
+  list.forEach((d,i)=>{
+    const idx=DATA.indexOf(d);
+    const card=document.createElement('article');card.className='card';
+    const fav=shortlist.has(idx);
+    card.innerHTML=`
+      <button class="fav ${fav?'on':''}" data-i="${idx}" title="Add to trip">${fav?'★':'☆'}</button>
+      <div class="top" style="${patternSVG(d)}">
+        <span class="num">${String(i+1).padStart(2,'0')}</span>
+        <span class="reg">${d.r.replace(' & ',' / ')}</span>
+      </div>
+      <div class="body">
+        <h3>${d.n}</h3>
+        <p class="blurb">${d.b}</p>
+        <div class="tags">
+          ${d.t.slice(0,3).map(t=>`<span class="tag">${t}</span>`).join('')}
+          <span class="tag season">${d.s[0]}${d.s.length>1?' +':''}</span>
+          <span class="tag cost">${'€'.repeat(d.cost)}</span>
+        </div>
+        ${d.food&&d.food.length?`<div class="foodhint"><b>Eat:</b> ${d.food[0]}</div>`:''}
+        ${d.fact?`<div class="cardfact"><b>Did you know?</b> ${d.fact}</div>`:''}
+      </div>`;
+    card.querySelector('.fav').onclick=(e)=>{e.stopPropagation();toggleFav(idx);};
+    card.onclick=()=>openModal(idx);
+    g.appendChild(card);
+  });
+}
+
+// ---------- Map ----------
+const BOUNDS={minLng:25.5,maxLng:45,minLat:35.8,maxLat:42.3};
+function project(lat,lng,W,H,pad){
+  const x=pad+((lng-BOUNDS.minLng)/(BOUNDS.maxLng-BOUNDS.minLng))*(W-2*pad);
+  const y=pad+((BOUNDS.maxLat-lat)/(BOUNDS.maxLat-BOUNDS.minLat))*(H-2*pad);
+  return [x,y];
+}
+function renderMap(list){
+  const svg=document.getElementById('map');const W=1000,H=460,pad=46;
+  const set=new Set(list.map(d=>DATA.indexOf(d)));
+  let s=`<defs>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE3CC"/><stop offset="1" stop-color="#E4D2AE"/>
+    </linearGradient></defs>`;
+  s+=`<rect x="20" y="20" width="${W-40}" height="${H-40}" rx="26" fill="url(#land)" stroke="#D8C49E" stroke-width="1.5"/>`;
+  // sea labels
+  s+=`<text x="${W/2}" y="46" text-anchor="middle" fill="#9DB7B2" font-family="Fraunces" font-style="italic" font-size="20" letter-spacing="3">B L A C K   S E A</text>`;
+  s+=`<text x="70" y="${H-60}" fill="#B59A95" font-family="Fraunces" font-style="italic" font-size="17" letter-spacing="2" transform="rotate(-90 70 ${H-60})">AEGEAN</text>`;
+  s+=`<text x="${W/2}" y="${H-30}" text-anchor="middle" fill="#C9A48E" font-family="Fraunces" font-style="italic" font-size="18" letter-spacing="3">M E D I T E R R A N E A N   S E A</text>`;
+  // points
+  DATA.forEach((d,i)=>{
+    const [x,y]=project(d.lat,d.lng,W,H,pad);
+    const on=set.has(i);
+    const col=REGIONS[d.r];
+    s+=`<g class="pt" data-i="${i}" style="cursor:pointer;opacity:${on?1:.16};transition:opacity .2s">
+      <circle cx="${x}" cy="${y}" r="11" fill="${col}" opacity="0.18"/>
+      <circle cx="${x}" cy="${y}" r="5.5" fill="${col}" stroke="#FFFBF2" stroke-width="1.6"/>
+    </g>`;
+  });
+  svg.innerHTML=s;
+  const tip=document.getElementById('mapTip');
+  svg.querySelectorAll('.pt').forEach(g=>{
+    const i=+g.dataset.i;
+    g.addEventListener('click',()=>openModal(i));
+    g.addEventListener('mousemove',(e)=>{
+      const rect=svg.getBoundingClientRect();
+      const wr=document.getElementById('mapwrap').getBoundingClientRect();
+      tip.textContent=DATA[i].n;
+      tip.style.left=(e.clientX-wr.left)+'px';
+      tip.style.top=(e.clientY-wr.top)+'px';
+      tip.style.opacity=1;
+    });
+    g.addEventListener('mouseleave',()=>tip.style.opacity=0);
+  });
+}
+
+// ---------- Modal ----------
+function openModal(idx){
+  const d=DATA[idx];const m=document.getElementById('modal');
+  const fav=shortlist.has(idx);
+  m.innerHTML=`
+    <button class="x" id="closeModal">&times;</button>
+    <div class="hd" style="${patternSVG(d)}"><span class="reg">${d.r}</span></div>
+    <div class="ct">
+      <h2>${d.n}</h2>
+      <p class="sub">${d.b}</p>
+      ${d.fact?`<div class="fact"><span class="fl">Did you know?</span>${d.fact}</div>`:''}
+      <div class="row">
+        <span class="pill"><b>Best season</b> ${d.s.join(', ')}</span>
+        <span class="pill"><b>Suggested</b> ${d.d} day${d.d>1?'s':''}</span>
+      </div>
+      <div class="row">${d.t.map(t=>`<span class="pill">${t}</span>`).join('')}</div>
+      <h4>Why go</h4>
+      <p class="why">${d.w}</p>
+      <h4>Don't miss</h4>
+      <ul class="hl">${d.h.map(x=>`<li>${x}</li>`).join('')}</ul>
+      ${d.food&&d.food.length?`<h4>Local food to try</h4>
+      <ul class="hl food">${d.food.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
+      <h4>Rough costs</h4>
+      <div class="row">
+        <span class="pill"><b>Level</b> <span style="color:var(--gold)">${'€'.repeat(d.cost)}</span> ${COSTLABEL[d.cost]}</span>
+        <span class="pill"><b>Casual meal</b> ${d.meal}</span>
+        <span class="pill"><b>Per day</b> ~€${d.pd}</span>
+      </div>
+      ${d.tip?`<p class="costnote">${d.tip}</p>`:''}
+      <p class="costnote dim">Rough mid-range guide per person for 2026; the lira moves fast, so treat it as a ballpark. As a Turkish citizen, a Müzekart gets you into most museums for a fraction of the foreigner price.</p>
+      <button class="addbtn ${fav?'on':''}" id="modalAdd">${fav?'★  Remove from my trip':'＋  Add to my trip'}</button>
+    </div>`;
+  document.getElementById('overlay').classList.add('show');
+  document.getElementById('closeModal').onclick=closeModal;
+  document.getElementById('modalAdd').onclick=()=>{toggleFav(idx);openModal(idx);};
+}
+function closeModal(){document.getElementById('overlay').classList.remove('show');}
+document.getElementById('overlay').addEventListener('click',e=>{if(e.target.id==='overlay')closeModal();});
+
+// ---------- Shortlist ----------
+function toggleFav(idx){
+  if(shortlist.has(idx))shortlist.delete(idx);else shortlist.set(idx,DATA[idx]);
+  document.getElementById('slCount').textContent=shortlist.size;
+  render();renderDrawer();
+}
+function renderDrawer(){
+  const body=document.getElementById('dbody');const df=document.getElementById('df');const dsum=document.getElementById('dsum');
+  if(!shortlist.size){
+    body.innerHTML=`<div class="dempty">Your trip list is empty.<br>Tap the star on any place to add it here.</div>`;
+    df.style.display="none";dsum.textContent="";return;
+  }
+  let totalDays=0, totalBudget=0;
+  body.innerHTML="";
+  shortlist.forEach((d,idx)=>{
+    totalDays+=d.d; totalBudget+=d.pd*d.d;
+    const el=document.createElement('div');el.className='di';
+    el.innerHTML=`<div class="sw" style="${patternSVG(d)}"></div>
+      <div class="info"><b>${d.n}</b><span>${d.r.replace(' & ',' / ')} · ${d.d}d · ~€${d.pd}/day</span></div>
+      <button class="rm" data-i="${idx}">&times;</button>`;
+    el.querySelector('.rm').onclick=()=>toggleFav(idx);
+    el.querySelector('.info').onclick=()=>{openModal(idx);};
+    body.appendChild(el);
+  });
+  dsum.innerHTML=`${shortlist.size} places · about ${totalDays} days · <b>~€${totalBudget.toLocaleString()}</b> mid-range`;
+  // build copy text
+  let txt=`MY TURKEY TRIP (${shortlist.size} stops, ~${totalDays} days, ~€${totalBudget} mid-range pp)\n\n`;
+  let i=1;shortlist.forEach(d=>{txt+=`${i++}. ${d.n} (${d.r}), ${d.d}d, ~€${d.pd}/day. Best: ${d.s.join('/')}. ${d.b}\n   Eat: ${(d.food||[]).slice(0,2).join('; ')}\n`;});
+  txt+=`\nBudget is a rough 2026 mid-range estimate per person, excluding flights and intercity transport.`;
+  document.getElementById('slText').value=txt;
+  df.style.display="block";
+}
+document.getElementById('copyBtn').onclick=()=>{
+  const ta=document.getElementById('slText');ta.select();
+  let ok=false;
+  if(navigator.clipboard){navigator.clipboard.writeText(ta.value).then(()=>{flashCopy(true);}).catch(()=>{try{document.execCommand('copy');flashCopy(true);}catch(e){flashCopy(false);}});}
+  else{try{document.execCommand('copy');ok=true;}catch(e){}flashCopy(ok);}
+};
+function flashCopy(ok){const b=document.getElementById('copyBtn');const t=b.textContent;b.textContent=ok?'Copied ✓':'Select the text above and copy';setTimeout(()=>b.textContent=t,1600);}
+
+function openDrawer(){renderDrawer();document.getElementById('drawer').classList.add('show');document.getElementById('scrim').classList.add('show');}
+function closeDrawer(){document.getElementById('drawer').classList.remove('show');document.getElementById('scrim').classList.remove('show');}
+document.getElementById('openDrawer').onclick=openDrawer;
+document.getElementById('closeDrawer').onclick=closeDrawer;
+document.getElementById('scrim').onclick=closeDrawer;
+
+// ---------- View toggle ----------
+document.getElementById('vGrid').onclick=()=>setView('grid');
+document.getElementById('vMap').onclick=()=>setView('map');
+function setView(v){
+  view=v;
+  document.getElementById('vGrid').classList.toggle('on',v==='grid');
+  document.getElementById('vMap').classList.toggle('on',v==='map');
+  document.getElementById('grid').classList.toggle('hide',v==='map');
+  document.getElementById('mapwrap').classList.toggle('show',v==='map');
+  render();
+}
+
+// ---------- Search + clear ----------
+document.getElementById('q').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();render();});
+document.getElementById('surprise').onclick=()=>{
+  const list=filtered();const pool=list.length?list:DATA;
+  const d=pool[Math.floor(Math.random()*pool.length)];
+  openModal(DATA.indexOf(d));
+};
+document.getElementById('clearBtn').onclick=()=>{
+  activeRegions.clear();activeTypes.clear();activeSeasons.clear();activeCost.clear();query="";
+  document.getElementById('q').value="";
+  document.querySelectorAll('.chip.on').forEach(c=>c.classList.remove('on'));
+  render();
+};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeDrawer();}});
+
+// ---------- Init ----------
+document.getElementById('stPlaces').textContent=DATA.length;
+document.getElementById('stCoast').textContent=DATA.filter(d=>d.t.includes('Beaches')||d.t.includes('Sailing')||d.t.includes('Diving')).length;
+buildChips();
+render();
+</script>
+</body>
+</html>
